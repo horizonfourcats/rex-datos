@@ -7,14 +7,5 @@
     "poster": "https://placehold.co/600x900/0f172a/e2e8f0?text=HORIZONTE+CERO",
     "link": "go:mov_horizonte",
     "featured": true
-  },
-  {
-    "id": "mov-sombra-en-el-asfalto",
-    "title": "Sombra en el Asfalto",
-    "genre": "Acción",
-    "year": 2025,
-    "poster": "https://placehold.co/600x900/1c1917/fca5a5?text=SOMBRA+EN+EL+ASFALTO",
-    "link": "go:mov_sombra",
-    "featured": true
   }
 ]
