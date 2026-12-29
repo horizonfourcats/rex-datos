@@ -29,7 +29,7 @@
     "type": "movie",
     "logo": "https://image.tmdb.org/t/p/original/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
     "title": "Ray Gunn",
-    "subtitle": "Cuanto más altos son los rascacielos, más largas son las sombras.",
+    "subtitle": "Película de Brad Bird",
     "desc": "Cuando una señal desconocida atraviesa la órbita terrestre, una tripulación de rescate deberá cruzar el límite del sistema solar.",
     "img": "https://image.tmdb.org/t/p/original/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
     "imgMobile": "https://image.tmdb.org/t/p/original/ar1oBdAi6ylD62gkgDgusvVSC66.jpg",
@@ -47,7 +47,9 @@
       6
     ],
     "showTimeStart": "00:00",
-    "showTimeEnd": "23:59"
+    "showTimeEnd": "23:59",
+    "startDate": "",
+    "endDate": ""
   },
   {
     "type": "live",
