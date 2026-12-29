@@ -1,5 +1,109 @@
 [
   {
+    "id": "ser-fool-night",
+    "title": "Fool Night",
+    "genre": "Drama, Sci-Fi, Fantasía, Anime",
+    "year": 2026,
+    "seasonsCount": 1,
+    "poster": "https://image.tmdb.org/t/p/original/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
+    "link": "go:next",
+    "featured": true,
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/w8LXR83apLBS8YodzovrgpbRkA8.png",
+    "clasificacion": "16+",
+    "generos": [
+      "1 Temporada",
+      "Drama",
+      "Sci-Fi",
+      "Fantasía",
+      "Anime"
+    ],
+    "sinopsis": "En un futuro sin sol, en el que los humanos se convierten en plantas para fabricar oxígeno, un joven desesperado se somete al cambio y termina desenterrando una conspiración.",
+    "trailer": "https://www.youtube.com/watch?v=2Qg_AfPF2sM",
+    "fechaEstreno": "",
+    "temporadas": [
+      {
+        "id": "1",
+        "nombre": "Temporada 1",
+        "episodios": [
+          {
+            "titulo": "Lirio araña rojo",
+            "descripcion": "Hace cien años que el mundo no ve la luz del sol. Para huir de la pobreza y de una madre violenta, Toshiro decide someterse a la florificación por diez millones de yenes.",
+            "miniatura": "https://image.tmdb.org/t/p/original/tlbKVi5hlgxVpH9KG1wFC5eExkl.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Baya zafiro",
+            "descripcion": "En su primer día en el Instituto de Florificación Nacional, Toshiro toma el caso de una pianista que busca el espíritu en flor de su padre. Pero la chica esconde algo.",
+            "miniatura": "https://image.tmdb.org/t/p/original/aw8hVmWzYGcyRynU7FfvpitrODf.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Liriope",
+            "descripcion": "Con las tensiones antiflorificación en aumento y un asesino suelto, Yomiko le pide ayuda a Toshiro. Pero él está consumido por la angustia de saber que le queda muy poco tiempo.",
+            "miniatura": "https://image.tmdb.org/t/p/original/t2nSYjmoyldl6eFSr61j65ZZWno.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Loto",
+            "descripcion": "Toshiro, impulsado por la venganza, se une a la caza de Ivy. Mientras tanto, un padre en apuros se involucra en el movimiento antiflorificación por el bien de su hija.",
+            "miniatura": "https://image.tmdb.org/t/p/original/1dTQ7vM3x1aTU6Tvpxe317s0Zfv.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Kagikazura",
+            "descripcion": "Después de que caen Akira y Kanaeno, Toshiro se prepara para morir..., pero Ivy no lo mata. En su lugar, le dice, con la voz de un niño: «Esa mujer me quitó a mi hermanita».",
+            "miniatura": "https://image.tmdb.org/t/p/original/kGiQn2B1bKm04F1sQxyPJlBIiXR.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Anémona",
+            "descripcion": "Luego de que Ivy mencionara el Desfile, Toshiro se aventura al barrio pobre y descubre el ritual y los sacrificios que mantienen el sistema en marcha.",
+            "miniatura": "https://image.tmdb.org/t/p/original/hCbOR3KReyslUM6GwmeOgQMGh79.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "No me olvides",
+            "descripcion": "Limpiar el nombre del Instituto de Florificación Nacional implica probar que Ivy no fue parte de él. Pero cuanto más indagan Toshiro y Yomiko, más difícil es creer en el sistema.",
+            "miniatura": "https://image.tmdb.org/t/p/original/5H7Go6sbCm90gYTUJr3aQ6Abql5.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Tanaceto",
+            "descripcion": "Mientras Hikasa lanza su partido antiflorificación, Yomiko organiza una emboscada para secuestrar a uno de sus hombres. Pero, ¿lograrán conseguir la evidencia que necesitan?",
+            "miniatura": "https://image.tmdb.org/t/p/original/j3WQp8unPsd2J0ZT847qg0XDg2l.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Hierba con olor a pescado",
+            "descripcion": "Las protestas frente a la Agencia de Florificación llegan a un punto crítico. ¿La jugada de Yomiko? Falsificar un documento para atraer a la mente maestra detrás de Ivy.",
+            "miniatura": "https://image.tmdb.org/t/p/original/yg41OGQMdLP8On7oJcDT82yJN4g.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Genciana",
+            "descripcion": "Todo empieza a derrumbarse. Capturan a Akira, les confiscan el documento y un rostro inesperado aparece súbitamente. Entretanto, Yomiko procede con su maniobra.",
+            "miniatura": "https://image.tmdb.org/t/p/original/zBn5GosAyG78v74IYAxNIw3O6Ek.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Ivy",
+            "descripcion": "Toshiro protege a Yomiko en el tren semidestruido y entra en contacto con Ivy. De repente, se ve inmerso en los dolorosos recuerdos del niño atrapado dentro.",
+            "miniatura": "https://image.tmdb.org/t/p/original/phlfTBf5Cc3yIt2KMUddjPKWe3E.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Passiflora",
+            "descripcion": "Mientras se libra una lucha de vida o muerte, Mukuru le pide a Toshiro que sean amigos. Entretanto, Yomiko hace un trato con Kudai y descubre la verdad sobre la florificación.",
+            "miniatura": "https://image.tmdb.org/t/p/original/b0Hq7wk8BwmapmrI7PdBHhvsgr6.jpg",
+            "url": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "ser-mikami-la-cazafantasmas",
     "title": "Mikami La cazafantasmas",
     "genre": "Animación, Sci-Fi & Fantasy, Comedia",
