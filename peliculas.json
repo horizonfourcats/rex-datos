@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": "mov-clayface",
+    "title": "Clayface",
+    "genre": "TERROR, SUSPENSO, CIENCIA FICCIÓN",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/original/sABj483SMS47GaaHM5tMG2Fdk2b.jpg",
+    "link": "go:clayface",
+    "featured": true
+  }
+]
