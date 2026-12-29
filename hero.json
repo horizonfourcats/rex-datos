@@ -1,6 +1,30 @@
 [
   {
     "type": "movie",
+    "logo": "https://i.imgur.com/FRCidxR.png",
+    "title": "Buenos días, Perú",
+    "subtitle": "Buenos días, Perú",
+    "desc": "Un matutino por excelencia de la televisión peruana con información de la actualidad nacional e internacional.",
+    "img": "https://i.imgur.com/OGf8j2N.png",
+    "imgMobile": "https://i.imgur.com/0L0hVkf.png",
+    "link": "go:tvev",
+    "tag": "EN VIVO",
+    "meta": "Noticias · 2026 · Perú",
+    "buttonText": "VER AHORA",
+    "showDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "showTimeStart": "06:30",
+    "showTimeEnd": "09:30",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "type": "movie",
     "logo": "https://image.tmdb.org/t/p/original/pkXQ6qyizhRQJ6hitq33ZVNzXV7.png",
     "title": "Clayface",
     "subtitle": "Mira al miedo a la cara.",
