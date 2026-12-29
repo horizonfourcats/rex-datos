@@ -112,18 +112,31 @@
     "poster": "https://image.tmdb.org/t/p/original/xw9zbZX5HmEHSTr769oiuHzND9X.jpg",
     "link": "go:next",
     "featured": true,
-    "posterHorizontal": "https://image.tmdb.org/t/p/original/xw9zbZX5HmEHSTr769oiuHzND9X.jpg",
-    "posterVertical": "https://image.tmdb.org/t/p/original/xw9zbZX5HmEHSTr769oiuHzND9X.jpg",
-    "logo": "",
-    "clasificacion": "",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/uHOZs3gbnXohfhnCHo1qfzi1Bp1.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/uHOZs3gbnXohfhnCHo1qfzi1Bp1.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/x8kTllGxnZSsYX4kedOb5rgHAz0.png",
+    "clasificacion": "16+",
     "generos": [
       "1 Temporada",
       "Drama",
       "Documental"
     ],
     "sinopsis": "",
-    "trailer": "",
+    "trailer": "https://app.drime.cloud/api/v1/file-entries/1479251822?shareable_link=KfgALchZra03XoLua5pnepPRjevEV9",
     "fechaEstreno": "",
-    "temporadas": []
+    "temporadas": [
+      {
+        "id": "1",
+        "nombre": "Temporada 1",
+        "episodios": [
+          {
+            "titulo": "No es dinero fácil",
+            "descripcion": "Kenni Finol y otras mujeres jóvenes llegan de Venezuela, Colombia y Argentina a México en busca de un futuro mejor, pero terminan atrapadas en una red de explotación sexual.",
+            "miniatura": "https://image.tmdb.org/t/p/original/bUmhmtfzVHjy0N0gXgV3InjXnk3.jpg",
+            "url": "https://app.drime.cloud/api/v1/file-entries/1473235902?shareable_link=6YOZaycFF2Fns0rLUUpsFszFF1NHQa"
+          }
+        ]
+      }
+    ]
   }
 ]
