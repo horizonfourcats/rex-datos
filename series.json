@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ser-el-portal",
+    "title": "El Portal",
+    "genre": "Drama, Documental",
+    "year": 2024,
+    "seasonsCount": 1,
+    "poster": "https://image.tmdb.org/t/p/original/xw9zbZX5HmEHSTr769oiuHzND9X.jpg",
+    "link": "go:portal",
+    "featured": true
+  },
+  {
+    "id": "ser-codigo-rojo",
+    "title": "Código Rojo",
+    "genre": "Thriller",
+    "year": 2026,
+    "seasonsCount": 2,
+    "poster": "https://placehold.co/600x900/18090d/fecdd3?text=CODIGO+ROJO",
+    "link": "go:ser_codigorojo",
+    "featured": true
+  }
+]
