@@ -16,14 +16,5 @@
     "poster": "https://placehold.co/600x900/1c1917/fca5a5?text=SOMBRA+EN+EL+ASFALTO",
     "link": "go:mov_sombra",
     "featured": true
-  },
-  {
-    "id": "mov-el-ultimo-acorde",
-    "title": "El Último Acorde",
-    "genre": "Drama",
-    "year": 2026,
-    "poster": "https://placehold.co/600x900/1e1b4b/c7d2fe?text=EL+ULTIMO+ACORDE",
-    "link": "go:mov_acorde",
-    "featured": true
   }
 ]
