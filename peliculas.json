@@ -1,5 +1,14 @@
 [
   {
+    "id": "mov-obsesi-n",
+    "title": "Obsesión",
+    "genre": "Terror",
+    "year": 2026,
+    "poster": "https://image.tmdb.org/t/p/original/rmCkNtzYR2xTOO3ZXmIqB5zgYdE.jpg",
+    "link": "go:next",
+    "featured": true
+  },
+  {
     "id": "mov-clayface",
     "title": "Clayface",
     "genre": "TERROR, SUSPENSO, CIENCIA FICCIÓN",
