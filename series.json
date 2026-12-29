@@ -110,7 +110,20 @@
     "year": 2024,
     "seasonsCount": 1,
     "poster": "https://image.tmdb.org/t/p/original/xw9zbZX5HmEHSTr769oiuHzND9X.jpg",
-    "link": "go:portal",
-    "featured": true
+    "link": "go:next",
+    "featured": true,
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/xw9zbZX5HmEHSTr769oiuHzND9X.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/xw9zbZX5HmEHSTr769oiuHzND9X.jpg",
+    "logo": "",
+    "clasificacion": "",
+    "generos": [
+      "1 Temporada",
+      "Drama",
+      "Documental"
+    ],
+    "sinopsis": "",
+    "trailer": "",
+    "fechaEstreno": "",
+    "temporadas": []
   }
 ]
