@@ -1,6 +1,32 @@
 [
   {
     "type": "movie",
+    "logo": "https://image.tmdb.org/t/p/original/pkXQ6qyizhRQJ6hitq33ZVNzXV7.png",
+    "title": "Clayface",
+    "subtitle": "Mira al miedo a la cara.",
+    "desc": "Para mantener su relevancia como actor de películas clase B, Matt Hagen se inyecta una sustancia solo para descubrir que puede remodelar su rostro y su forma.",
+    "img": "https://image.tmdb.org/t/p/original/lwT6XGGLAnCOnsCtZTVrNZJUIee.jpg",
+    "imgMobile": "https://image.tmdb.org/t/p/original/ysRLLTyWPcbJzlRbEv0XJBO93eg.jpg",
+    "link": "go:clayface",
+    "tag": "ESTRENO",
+    "meta": "Acción • 2026 • 1h 49m",
+    "buttonText": "VER AHORA",
+    "showDays": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "showTimeStart": "00:00",
+    "showTimeEnd": "23:59",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
+    "type": "movie",
     "logo": "https://image.tmdb.org/t/p/original/x8kTllGxnZSsYX4kedOb5rgHAz0.png",
     "title": "El portal: La historia oculta de Zona Divas",
     "subtitle": "Documental impactante",
