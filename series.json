@@ -7,7 +7,7 @@
     "seasonsCount": 1,
     "poster": "https://image.tmdb.org/t/p/original/s6bMNYqk6SV3QCCZNNFapuSgi4R.jpg",
     "link": "go:next",
-    "featured": true,
+    "featured": false,
     "posterHorizontal": "https://image.tmdb.org/t/p/original/gNBBFRCPXeAiEVpAhUbGPQBSaVa.jpg",
     "posterVertical": "https://image.tmdb.org/t/p/original/s6bMNYqk6SV3QCCZNNFapuSgi4R.jpg",
     "logo": "https://image.tmdb.org/t/p/original/cPlk3GEPdyhJuZQuJxVVFdAeAgS.png",
