@@ -1,17 +1,25 @@
 [
   {
     "type": "movie",
-    "logo": "",
-    "title": "HORIZONTE CERO",
-    "subtitle": "Estreno exclusivo en cine en casa",
+    "logo": "https://image.tmdb.org/t/p/original/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
+    "title": "Ray Gunn",
+    "subtitle": "Cuanto más altos son los rascacielos, más largas son las sombras.",
     "desc": "Cuando una señal desconocida atraviesa la órbita terrestre, una tripulación de rescate deberá cruzar el límite del sistema solar.",
-    "img": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=1920&q=80",
-    "imgMobile": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=900&q=80",
-    "link": "go:mov_horizonte",
+    "img": "https://image.tmdb.org/t/p/original/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+    "imgMobile": "https://image.tmdb.org/t/p/original/ar1oBdAi6ylD62gkgDgusvVSC66.jpg",
+    "link": "go:raygunn",
     "tag": "ESTRENO",
-    "meta": "Ciencia Ficción · 2026 · 2h 18m",
+    "meta": "Ciencia Ficción · 2026 · 2h",
     "buttonText": "VER PELÍCULA",
-    "showDays": [0, 1, 2, 3, 4, 5, 6],
+    "showDays": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
     "showTimeStart": "00:00",
     "showTimeEnd": "23:59"
   },
@@ -27,7 +35,15 @@
     "tag": "EN VIVO",
     "meta": "Deportes · Aventura",
     "buttonText": "VER EN VIVO",
-    "showDays": [0, 1, 2, 3, 4, 5, 6],
+    "showDays": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
     "showTimeStart": "00:00",
     "showTimeEnd": "23:59"
   }
