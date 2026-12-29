@@ -1,0 +1,23 @@
+{
+  "tvCategories": [
+    { "title": "Noticias", "stationIds": ["DW", "RT", "Exitosa", "RPP"] },
+    { "title": "TV Peruana", "stationIds": ["america", "latina", "atv", "Exitosa", "panamericana"] },
+    { "title": "Deportes", "stationIds": ["cazetv", "redbulltv", "clarosports"] },
+    { "title": "Cultural y Naturaleza", "stationIds": ["planeta salvaje", "lovenature"] }
+  ],
+  "channels": {
+    "planeta salvaje": { "name": "Planeta Salvaje", "img": "https://i.imgur.com/xBNIfRt.png", "link": "go:ps", "genre": "Cultural" },
+    "cazetv":          { "name": "Cazé TV",         "img": "https://i.imgur.com/XsogOcM.png", "link": "go:ctv", "genre": "Deportes" },
+    "clarosports":     { "name": "Claro Sports",    "img": "https://i.imgur.com/6NErmrQ.png", "link": "go:cs", "genre": "Deportes" },
+    "redbulltv":       { "name": "Red Bull TV",     "img": "https://i.imgur.com/TrFdK5M.png", "link": "go:rbtv", "genre": "Deportes" },
+    "lovenature":      { "name": "Love Nature",     "img": "https://i.imgur.com/PCNMJs6.png", "link": "go:ln", "genre": "Cultural" },
+    "panamericana":    { "name": "Panamericana",    "img": "https://i.imgur.com/YwFCaKn.png", "link": "go:pana", "genre": "Noticias" },
+    "atv":             { "name": "ATV",             "img": "https://i.imgur.com/8ghhYHh.png", "link": "go:atv", "genre": "Noticias" },
+    "latina":          { "name": "Latina",          "img": "https://i.imgur.com/x4HJ7ze.png", "link": "go:latina", "genre": "Noticias" },
+    "america":         { "name": "América TV",      "img": "https://i.imgur.com/I0SpVIW.png", "link": "go:america", "genre": "Noticias" },
+    "DW":              { "name": "DW",              "img": "https://i.imgur.com/SsHuaqB.png", "link": "go:dw", "genre": "Noticias" },
+    "RPP":             { "name": "RPP",             "img": "https://i.imgur.com/Q5YE3qt.png", "link": "go:rpp", "genre": "Noticias" },
+    "Exitosa":         { "name": "Exitosa",         "img": "https://i.imgur.com/HQDPgox.png", "link": "go:exitosa", "genre": "Noticias" },
+    "RT":              { "name": "RT",              "img": "https://i.imgur.com/PtUZy7A.png", "link": "go:rt", "genre": "Noticias" }
+  }
+}
