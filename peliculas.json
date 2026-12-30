@@ -18,24 +18,6 @@
     "featured": true
   },
   {
-    "id": "mov-ray-gunn",
-    "title": "Ray Gunn",
-    "genre": "Animación, Ciencia ficción, Crimen, Misterio, Familia, Noir",
-    "year": 2026,
-    "duracion": "2h 0m",
-    "clasificacion": "14+",
-    "fechaEstreno": "2026-12-31",
-    "sinopsis": "En la retrofuturista Metropia, el investigador privado Ray Gunn queda envuelto en un caso que incluye muerte, áliens… y a una celebridad multifacética.",
-    "poster": "https://image.tmdb.org/t/p/original/cU8VAZLzQ1j3B8TnrAOp16E8Nmk.jpg",
-    "posterHorizontal": "https://image.tmdb.org/t/p/original/yDUiFEMdDlnCPR0nA5m965wnET1.jpg",
-    "posterVertical": "https://image.tmdb.org/t/p/original/xdEnDobjfy9iHP3veDT3GQeI0JC.jpg",
-    "logo": "https://image.tmdb.org/t/p/original/vBr47Ycv36xCHXynvZpWURivg5d.png",
-    "trailer": "https://www.youtube.com/watch?v=kemzuDmvABg",
-    "videoUrl": "",
-    "link": "go:raygunn",
-    "featured": true
-  },
-  {
     "id": "mov-obsesi-n",
     "title": "Obsesión",
     "genre": "Terror, Suspenso",
@@ -52,5 +34,23 @@
     "videoUrl": "https://app.drime.cloud/api/v1/file-entries/1482660203?shareable_link=7yezp8hGn4BWNEmadIu3iXMgyc2QK7",
     "link": "go:next",
     "featured": false
+  },
+  {
+    "id": "mov-ray-gunn",
+    "title": "Ray Gunn",
+    "genre": "Animación, Ciencia ficción, Crimen, Misterio, Familia, Noir",
+    "year": 2026,
+    "duracion": "2h 0m",
+    "clasificacion": "14+",
+    "fechaEstreno": "2026-12-31",
+    "sinopsis": "En la retrofuturista Metropia, el investigador privado Ray Gunn queda envuelto en un caso que incluye muerte, áliens… y a una celebridad multifacética.",
+    "poster": "https://image.tmdb.org/t/p/original/cU8VAZLzQ1j3B8TnrAOp16E8Nmk.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/yDUiFEMdDlnCPR0nA5m965wnET1.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/xdEnDobjfy9iHP3veDT3GQeI0JC.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/vBr47Ycv36xCHXynvZpWURivg5d.png",
+    "trailer": "https://www.youtube.com/watch?v=kemzuDmvABg",
+    "videoUrl": "",
+    "link": "go:raygunn",
+    "featured": true
   }
 ]
