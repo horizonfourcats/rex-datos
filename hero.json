@@ -1,16 +1,18 @@
 [
   {
-    "type": "movie",
+    "type": "channel",
+    "targetId": "latina",
+    "seriesId": "",
     "logo": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F27%2F21277546_686A447459BDB5C2.png&height=2000&resize=RATIO&format=WEBP",
     "title": "Latina noticias mediodía",
     "subtitle": "Las noticias del Perú y el mundo.",
     "desc": "Noticias al día con toda la información, reportes y la actualidad nacional e internacional de hoy.",
     "img": "https://i.imgur.com/i6eZQw0.jpeg",
     "imgMobile": "https://i.imgur.com/VegQx5S.jpeg",
-    "link": "go:latinatv",
+    "link": "#canal-latina",
     "tag": "EN VIVO",
     "meta": "Perú · 2026 · Mundo",
-    "buttonText": "VER AHORA",
+    "buttonText": "VER EN VIVO",
     "showDays": [
       1,
       2,
