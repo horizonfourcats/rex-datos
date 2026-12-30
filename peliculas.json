@@ -1,5 +1,23 @@
 [
   {
+    "id": "mov-avengers-doomsday",
+    "title": "Avengers: Doomsday",
+    "genre": "Ciencia ficción, Acción, Aventura",
+    "year": 2026,
+    "duracion": "2h 31m",
+    "clasificacion": "14+",
+    "fechaEstreno": "2027-03-21",
+    "sinopsis": "Los queridos héroes de tres universos distintos se ven arrastrados hacia una colisión mortal donde enfrentarán una amenaza existencial como ninguna otra que hayan encontrado.",
+    "poster": "https://image.tmdb.org/t/p/original/3A4IzhQHCzX5nuQParZp07F5rCT.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/3A4IzhQHCzX5nuQParZp07F5rCT.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/lH6jJR9F2AayU8yBL8T3WlYjlQp.png",
+    "trailer": "",
+    "videoUrl": "",
+    "link": "go:avengersdoomsd",
+    "featured": true
+  },
+  {
     "id": "mov-clayface",
     "title": "Clayface",
     "genre": "Terror, Suspenso, Ciencia Ficción",
