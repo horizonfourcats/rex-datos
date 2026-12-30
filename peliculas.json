@@ -2,11 +2,20 @@
   {
     "id": "mov-obsesi-n",
     "title": "Obsesión",
-    "genre": "Terror",
+    "genre": "Terror, Suspenso",
     "year": 2026,
+    "duracion": "1h 49m",
+    "clasificacion": "18+",
+    "fechaEstreno": "",
+    "sinopsis": "Tras romper el misterioso \"Sauce de un Deseo\" para conquistar el corazón de la chica que le gusta, un romántico empedernido consigue exactamente lo que pedía, pero pronto descubre que algunos deseos tienen un precio oscuro y siniestro.",
     "poster": "https://image.tmdb.org/t/p/original/rmCkNtzYR2xTOO3ZXmIqB5zgYdE.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/vj3niHx3ikSAIr1O8A2uBgwsuTp.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/yagcrMS95Zg3ybh2gTg0aspEAvz.png",
+    "trailer": "https://www.youtube.com/watch?v=BTc0Nicrw90",
+    "videoUrl": "",
     "link": "go:next",
-    "featured": true
+    "featured": false
   },
   {
     "id": "mov-clayface",
