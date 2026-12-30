@@ -7,7 +7,7 @@
     "seasonsCount": 3,
     "poster": "https://image.tmdb.org/t/p/original/evxTYlsABHvKkLBtwYqlW3HYnHw.jpg",
     "link": "go:next",
-    "featured": true,
+    "featured": false,
     "posterHorizontal": "https://image.tmdb.org/t/p/original/zBfnpI8883yeQkXK2kpLavHv9Yw.jpg",
     "posterVertical": "https://image.tmdb.org/t/p/original/d4KJiIEMJP5HgeIxiwgdT2sDA1Y.jpg",
     "logo": "https://image.tmdb.org/t/p/original/l6ZQhubKmgQrmW5F8pyO7iyBAnL.png",
@@ -23,7 +23,7 @@
     ],
     "sinopsis": "Un hombre de las cavernas justo en el inicio de la evolución y un dinosaurio al borde de la extinción unidos por la tragedia y una singular amistad que se convierte en la única esperanza de supervivencia en un mundo violento y primitivo.",
     "trailer": "",
-    "fechaEstreno": "",
+    "fechaEstreno": "2027-01-01",
     "temporadas": [
       {
         "id": "1",
