@@ -11,9 +11,18 @@
   {
     "id": "mov-clayface",
     "title": "Clayface",
-    "genre": "Terror, Suspenso, CIENCIA FICCIÓN",
+    "genre": "Terror, Suspenso, Ciencia Ficción",
     "year": 2026,
+    "duracion": "1h 49m",
+    "clasificacion": "18+",
+    "fechaEstreno": "",
+    "sinopsis": "Para mantener su relevancia como actor de películas clase B, Matt Hagen se inyecta una sustancia solo para descubrir que puede remodelar su rostro y su forma.",
     "poster": "https://image.tmdb.org/t/p/original/sABj483SMS47GaaHM5tMG2Fdk2b.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/lwT6XGGLAnCOnsCtZTVrNZJUIee.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/N02mrzHOb7ZUiLQiZ1rZgZhOFx.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/pkXQ6qyizhRQJ6hitq33ZVNzXV7.png",
+    "trailer": "",
+    "videoUrl": "https://app.drime.cloud/api/v1/file-entries/1478580792?shareable_link=7NVEeRUbzzVxaPMREDcOVopKeG7vYr",
     "link": "go:clayface",
     "featured": true
   }
