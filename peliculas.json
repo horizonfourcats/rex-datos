@@ -33,7 +33,7 @@
     "trailer": "https://www.youtube.com/watch?v=BTc0Nicrw90",
     "videoUrl": "https://app.drime.cloud/api/v1/file-entries/1482660203?shareable_link=7yezp8hGn4BWNEmadIu3iXMgyc2QK7",
     "link": "go:next",
-    "featured": false
+    "featured": true
   },
   {
     "id": "mov-ray-gunn",
