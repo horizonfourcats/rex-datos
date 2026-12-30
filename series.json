@@ -1,5 +1,98 @@
 [
   {
+    "id": "ser-efectos-colaterales",
+    "title": "Efectos colaterales",
+    "genre": "Animación, Drama, Comedia, Sci-Fi, Fantasía",
+    "year": 2025,
+    "seasonsCount": 1,
+    "poster": "https://image.tmdb.org/t/p/original/9f0vthsiAS3OpTbIbH9qpCzAL3A.jpg",
+    "link": "go:next",
+    "featured": false,
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/85ruu1cV5ifdnfdRDzwYBNNIzq1.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/rYsLEca2TwkABX5c04LuKZdjSTG.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/c7j5LKFZcnNzldtkzYuE6ApONe3.png",
+    "clasificacion": "16+",
+    "generos": [
+      "1 Temporada",
+      "Animación",
+      "Drama",
+      "Comedia",
+      "Sci-Fi",
+      "Fantasía"
+    ],
+    "sinopsis": "Marshall y Frances, dos excompañeros que comparten un secreto: descubrieron la mejor medicina del mundo, un hongo que puede curar casi cualquier cosa.",
+    "trailer": "",
+    "fechaEstreno": "",
+    "temporadas": [
+      {
+        "id": "1",
+        "nombre": "Temporada 1",
+        "episodios": [
+          {
+            "titulo": "Piloto",
+            "descripcion": "Marshall Cuso llega a Nueva York con un hongo que puede curar cualquier enfermedad o lesión.",
+            "miniatura": "https://image.tmdb.org/t/p/original/eFGd9Qsx8iS4uPeQawOWEZ26Nr0.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Fuego",
+            "descripcion": "Marshall se da a la fuga, intentando huir de Nueva York. Frances le cuenta el secreto del hongo a su jefe Rick. Rick la envía a la granja de Marshall para conseguir más, pero la situación se le va de las manos.",
+            "miniatura": "https://image.tmdb.org/t/p/original/6i3kHqtLoPUXgkyd6ohGq1cssSG.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Hildy",
+            "descripcion": "Marshall visita a una antigua mentora mientras aumentan las presiones.",
+            "miniatura": "https://image.tmdb.org/t/p/original/c2l9dERwqGQW9XJcF48ZcQTZrlJ.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Vertedero",
+            "descripcion": "Frances encuentra a Marshall en un lugar inesperado.",
+            "miniatura": "https://image.tmdb.org/t/p/original/gyvOMUlVWygPm8zoXMz6OqNeQb7.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Star-Tel-Lite",
+            "descripcion": "Marshall, Frances y sus alocados vecinos lidian con las consecuencias de un peligroso incidente.",
+            "miniatura": "https://image.tmdb.org/t/p/original/5EMaxIPubNvPDOlQvT9GNmJf8FN.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "En el sistema",
+            "descripcion": "Atrapado en la cárcel, Marshall se enfrenta a nuevas amenazas.",
+            "miniatura": "https://image.tmdb.org/t/p/original/5BvQclkPWptroWcImSAXGoaJ4Bl.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Pez globo",
+            "descripcion": "Un encuentro casual ofrece una arriesgada oportunidad de escape.",
+            "miniatura": "https://image.tmdb.org/t/p/original/yddWGjtnzJ92kW04IsqYJkoyTBm.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Amelia y Wyatt",
+            "descripcion": "Marshall y su nuevo aliado hacen una jugada audaz.",
+            "miniatura": "https://image.tmdb.org/t/p/original/mQJu9zn6jfcJJJytd7Ju3Ijuh5q.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Al borde del abismo",
+            "descripcion": "El proyecto de los hongos de Marshall se sale de control.",
+            "miniatura": "https://image.tmdb.org/t/p/original/7q6bSjhhDKMRVXibUeQcClqVBe0.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Redada",
+            "descripcion": "Fuerzas peligrosas convergen en el campamento de Marshall.",
+            "miniatura": "https://image.tmdb.org/t/p/original/jll8K701PBSicbQwAGnsHhjKAll.jpg",
+            "url": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "ser-primal",
     "title": "Primal",
     "genre": "Drama, Animación, Acción, Aventura, Sci-Fi, Fantasía",
@@ -220,6 +313,164 @@
             "descripcion": "Spear se ve envuelto en una batalla épica para apaciguar la sed de sangre del pueblo de Black River.",
             "miniatura": "https://image.tmdb.org/t/p/original/5mW71VCXvs9FAsFGkaJX7J5uMHm.jpg",
             "url": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ser-fool-night",
+    "title": "Fool Night",
+    "genre": "Drama, Sci-Fi, Fantasía, Anime",
+    "year": 2026,
+    "seasonsCount": 1,
+    "poster": "https://image.tmdb.org/t/p/original/4GNrLW7b59bDviw0l92K5P49pgK.jpg",
+    "link": "go:next",
+    "featured": true,
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/yXL48NXi4oKnnUbxwHtjH7ZmoMk.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/w8LXR83apLBS8YodzovrgpbRkA8.png",
+    "clasificacion": "16+",
+    "generos": [
+      "1 Temporada",
+      "Drama",
+      "Sci-Fi",
+      "Fantasía",
+      "Anime"
+    ],
+    "sinopsis": "En un futuro sin sol, en el que los humanos se convierten en plantas para fabricar oxígeno, un joven desesperado se somete al cambio y termina desenterrando una conspiración.",
+    "trailer": "https://www.youtube.com/watch?v=2Qg_AfPF2sM",
+    "fechaEstreno": "",
+    "temporadas": [
+      {
+        "id": "1",
+        "nombre": "Temporada 1",
+        "episodios": [
+          {
+            "titulo": "Lirio araña rojo",
+            "descripcion": "Hace cien años que el mundo no ve la luz del sol. Para huir de la pobreza y de una madre violenta, Toshiro decide someterse a la florificación por diez millones de yenes.",
+            "miniatura": "https://image.tmdb.org/t/p/original/tlbKVi5hlgxVpH9KG1wFC5eExkl.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Baya zafiro",
+            "descripcion": "En su primer día en el Instituto de Florificación Nacional, Toshiro toma el caso de una pianista que busca el espíritu en flor de su padre. Pero la chica esconde algo.",
+            "miniatura": "https://image.tmdb.org/t/p/original/aw8hVmWzYGcyRynU7FfvpitrODf.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Liriope",
+            "descripcion": "Con las tensiones antiflorificación en aumento y un asesino suelto, Yomiko le pide ayuda a Toshiro. Pero él está consumido por la angustia de saber que le queda muy poco tiempo.",
+            "miniatura": "https://image.tmdb.org/t/p/original/t2nSYjmoyldl6eFSr61j65ZZWno.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Loto",
+            "descripcion": "Toshiro, impulsado por la venganza, se une a la caza de Ivy. Mientras tanto, un padre en apuros se involucra en el movimiento antiflorificación por el bien de su hija.",
+            "miniatura": "https://image.tmdb.org/t/p/original/1dTQ7vM3x1aTU6Tvpxe317s0Zfv.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Kagikazura",
+            "descripcion": "Después de que caen Akira y Kanaeno, Toshiro se prepara para morir..., pero Ivy no lo mata. En su lugar, le dice, con la voz de un niño: «Esa mujer me quitó a mi hermanita».",
+            "miniatura": "https://image.tmdb.org/t/p/original/kGiQn2B1bKm04F1sQxyPJlBIiXR.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Anémona",
+            "descripcion": "Luego de que Ivy mencionara el Desfile, Toshiro se aventura al barrio pobre y descubre el ritual y los sacrificios que mantienen el sistema en marcha.",
+            "miniatura": "https://image.tmdb.org/t/p/original/hCbOR3KReyslUM6GwmeOgQMGh79.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "No me olvides",
+            "descripcion": "Limpiar el nombre del Instituto de Florificación Nacional implica probar que Ivy no fue parte de él. Pero cuanto más indagan Toshiro y Yomiko, más difícil es creer en el sistema.",
+            "miniatura": "https://image.tmdb.org/t/p/original/5H7Go6sbCm90gYTUJr3aQ6Abql5.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Tanaceto",
+            "descripcion": "Mientras Hikasa lanza su partido antiflorificación, Yomiko organiza una emboscada para secuestrar a uno de sus hombres. Pero, ¿lograrán conseguir la evidencia que necesitan?",
+            "miniatura": "https://image.tmdb.org/t/p/original/j3WQp8unPsd2J0ZT847qg0XDg2l.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Hierba con olor a pescado",
+            "descripcion": "Las protestas frente a la Agencia de Florificación llegan a un punto crítico. ¿La jugada de Yomiko? Falsificar un documento para atraer a la mente maestra detrás de Ivy.",
+            "miniatura": "https://image.tmdb.org/t/p/original/yg41OGQMdLP8On7oJcDT82yJN4g.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Genciana",
+            "descripcion": "Todo empieza a derrumbarse. Capturan a Akira, les confiscan el documento y un rostro inesperado aparece súbitamente. Entretanto, Yomiko procede con su maniobra.",
+            "miniatura": "https://image.tmdb.org/t/p/original/zBn5GosAyG78v74IYAxNIw3O6Ek.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Ivy",
+            "descripcion": "Toshiro protege a Yomiko en el tren semidestruido y entra en contacto con Ivy. De repente, se ve inmerso en los dolorosos recuerdos del niño atrapado dentro.",
+            "miniatura": "https://image.tmdb.org/t/p/original/phlfTBf5Cc3yIt2KMUddjPKWe3E.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Passiflora",
+            "descripcion": "Mientras se libra una lucha de vida o muerte, Mukuru le pide a Toshiro que sean amigos. Entretanto, Yomiko hace un trato con Kudai y descubre la verdad sobre la florificación.",
+            "miniatura": "https://image.tmdb.org/t/p/original/b0Hq7wk8BwmapmrI7PdBHhvsgr6.jpg",
+            "url": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ser-el-portal",
+    "title": "El Portal",
+    "genre": "Drama, Documental",
+    "year": 2024,
+    "seasonsCount": 1,
+    "poster": "https://image.tmdb.org/t/p/original/xw9zbZX5HmEHSTr769oiuHzND9X.jpg",
+    "link": "go:next",
+    "featured": true,
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/uHOZs3gbnXohfhnCHo1qfzi1Bp1.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/uHOZs3gbnXohfhnCHo1qfzi1Bp1.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/x8kTllGxnZSsYX4kedOb5rgHAz0.png",
+    "clasificacion": "16+",
+    "generos": [
+      "1 Temporada",
+      "Drama",
+      "Documental"
+    ],
+    "sinopsis": "En el lado más oscuro de la CDMX, mujeres en busca de una mejor vida se ven envueltas en una red de escorts online, sin imaginarse que todo culminaría en una serie de feminicidios.",
+    "trailer": "https://app.drime.cloud/api/v1/file-entries/1479251822?shareable_link=KfgALchZra03XoLua5pnepPRjevEV9",
+    "fechaEstreno": "",
+    "temporadas": [
+      {
+        "id": "1",
+        "nombre": "Temporada 1",
+        "episodios": [
+          {
+            "titulo": "No es dinero fácil",
+            "descripcion": "Kenni Finol y otras mujeres jóvenes llegan de Venezuela, Colombia y Argentina a México en busca de un futuro mejor, pero terminan atrapadas en una red de explotación sexual.",
+            "miniatura": "https://image.tmdb.org/t/p/original/bUmhmtfzVHjy0N0gXgV3InjXnk3.jpg",
+            "url": "https://app.drime.cloud/api/v1/file-entries/1473235902?shareable_link=6YOZaycFF2Fns0rLUUpsFszFF1NHQa"
+          },
+          {
+            "titulo": "Tienes una deuda",
+            "descripcion": "Se investiga el origen de Zona Divas. Una escort que se anunciaba en el portal web aparece entre las mujeres asesinadas.",
+            "miniatura": "https://image.tmdb.org/t/p/original/bCC7NlF07SwjcKOF173QZHTBzNt.jpg",
+            "url": "https://app.drime.cloud/api/v1/file-entries/1473672247?shareable_link=o8PgxjTMoc5FY5ut5wye8A2BgVLY2o"
+          },
+          {
+            "titulo": "Lágrimas de sangre",
+            "descripcion": "Algunas de las mujeres que trabajaban como escorts y se anunciaban en Zona Divas empiezan a recibir amenazas de muerte. Sintiendo los riesgos, Kenni intenta escapar.",
+            "miniatura": "https://image.tmdb.org/t/p/original/fkkEatFasONSalyc6zq13oh3hXI.jpg",
+            "url": "https://app.drime.cloud/api/v1/file-entries/1473671172?shareable_link=QBvZ4NgzoDn4lY89NntGxnmP2b08fh"
+          },
+          {
+            "titulo": "Kenni dejó una evidencia",
+            "descripcion": "Durante la investigación del feminicidio de Kenni, videos y mensajes de audio conducen a su agresor y a la red de trata con fines de explotación sexual que le trajo a México.",
+            "miniatura": "https://image.tmdb.org/t/p/original/3QXrVkLLqesqIKmIt3JkvjebN2P.jpg",
+            "url": "https://app.drime.cloud/api/v1/file-entries/1473673173?shareable_link=ACt0HqVOykEXDpN9b0ojxsYs6gtJII"
           }
         ]
       }
@@ -521,164 +772,6 @@
             "descripcion": "¿Okinu-chan se transporta al mundo del cine? Bishin y los demás salen a rescatarla, pero también se encuentran al otro lado de la pantalla. Allí, un montaje de espíritus malignos que habitan en las emociones contenidas en las imágenes opera en secreto. Mientras interpretan a los personajes de la película, Bishin y los demás intentan exorcizar a los espíritus malignos.",
             "miniatura": "https://image.tmdb.org/t/p/original/gR3B7CGsvAYMdw3AUg1P0Ulkvsf.jpg",
             "url": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "ser-fool-night",
-    "title": "Fool Night",
-    "genre": "Drama, Sci-Fi, Fantasía, Anime",
-    "year": 2026,
-    "seasonsCount": 1,
-    "poster": "https://image.tmdb.org/t/p/original/4GNrLW7b59bDviw0l92K5P49pgK.jpg",
-    "link": "go:next",
-    "featured": true,
-    "posterHorizontal": "https://image.tmdb.org/t/p/original/yXL48NXi4oKnnUbxwHtjH7ZmoMk.jpg",
-    "posterVertical": "https://image.tmdb.org/t/p/original/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
-    "logo": "https://image.tmdb.org/t/p/original/w8LXR83apLBS8YodzovrgpbRkA8.png",
-    "clasificacion": "16+",
-    "generos": [
-      "1 Temporada",
-      "Drama",
-      "Sci-Fi",
-      "Fantasía",
-      "Anime"
-    ],
-    "sinopsis": "En un futuro sin sol, en el que los humanos se convierten en plantas para fabricar oxígeno, un joven desesperado se somete al cambio y termina desenterrando una conspiración.",
-    "trailer": "https://www.youtube.com/watch?v=2Qg_AfPF2sM",
-    "fechaEstreno": "",
-    "temporadas": [
-      {
-        "id": "1",
-        "nombre": "Temporada 1",
-        "episodios": [
-          {
-            "titulo": "Lirio araña rojo",
-            "descripcion": "Hace cien años que el mundo no ve la luz del sol. Para huir de la pobreza y de una madre violenta, Toshiro decide someterse a la florificación por diez millones de yenes.",
-            "miniatura": "https://image.tmdb.org/t/p/original/tlbKVi5hlgxVpH9KG1wFC5eExkl.jpg",
-            "url": ""
-          },
-          {
-            "titulo": "Baya zafiro",
-            "descripcion": "En su primer día en el Instituto de Florificación Nacional, Toshiro toma el caso de una pianista que busca el espíritu en flor de su padre. Pero la chica esconde algo.",
-            "miniatura": "https://image.tmdb.org/t/p/original/aw8hVmWzYGcyRynU7FfvpitrODf.jpg",
-            "url": ""
-          },
-          {
-            "titulo": "Liriope",
-            "descripcion": "Con las tensiones antiflorificación en aumento y un asesino suelto, Yomiko le pide ayuda a Toshiro. Pero él está consumido por la angustia de saber que le queda muy poco tiempo.",
-            "miniatura": "https://image.tmdb.org/t/p/original/t2nSYjmoyldl6eFSr61j65ZZWno.jpg",
-            "url": ""
-          },
-          {
-            "titulo": "Loto",
-            "descripcion": "Toshiro, impulsado por la venganza, se une a la caza de Ivy. Mientras tanto, un padre en apuros se involucra en el movimiento antiflorificación por el bien de su hija.",
-            "miniatura": "https://image.tmdb.org/t/p/original/1dTQ7vM3x1aTU6Tvpxe317s0Zfv.jpg",
-            "url": ""
-          },
-          {
-            "titulo": "Kagikazura",
-            "descripcion": "Después de que caen Akira y Kanaeno, Toshiro se prepara para morir..., pero Ivy no lo mata. En su lugar, le dice, con la voz de un niño: «Esa mujer me quitó a mi hermanita».",
-            "miniatura": "https://image.tmdb.org/t/p/original/kGiQn2B1bKm04F1sQxyPJlBIiXR.jpg",
-            "url": ""
-          },
-          {
-            "titulo": "Anémona",
-            "descripcion": "Luego de que Ivy mencionara el Desfile, Toshiro se aventura al barrio pobre y descubre el ritual y los sacrificios que mantienen el sistema en marcha.",
-            "miniatura": "https://image.tmdb.org/t/p/original/hCbOR3KReyslUM6GwmeOgQMGh79.jpg",
-            "url": ""
-          },
-          {
-            "titulo": "No me olvides",
-            "descripcion": "Limpiar el nombre del Instituto de Florificación Nacional implica probar que Ivy no fue parte de él. Pero cuanto más indagan Toshiro y Yomiko, más difícil es creer en el sistema.",
-            "miniatura": "https://image.tmdb.org/t/p/original/5H7Go6sbCm90gYTUJr3aQ6Abql5.jpg",
-            "url": ""
-          },
-          {
-            "titulo": "Tanaceto",
-            "descripcion": "Mientras Hikasa lanza su partido antiflorificación, Yomiko organiza una emboscada para secuestrar a uno de sus hombres. Pero, ¿lograrán conseguir la evidencia que necesitan?",
-            "miniatura": "https://image.tmdb.org/t/p/original/j3WQp8unPsd2J0ZT847qg0XDg2l.jpg",
-            "url": ""
-          },
-          {
-            "titulo": "Hierba con olor a pescado",
-            "descripcion": "Las protestas frente a la Agencia de Florificación llegan a un punto crítico. ¿La jugada de Yomiko? Falsificar un documento para atraer a la mente maestra detrás de Ivy.",
-            "miniatura": "https://image.tmdb.org/t/p/original/yg41OGQMdLP8On7oJcDT82yJN4g.jpg",
-            "url": ""
-          },
-          {
-            "titulo": "Genciana",
-            "descripcion": "Todo empieza a derrumbarse. Capturan a Akira, les confiscan el documento y un rostro inesperado aparece súbitamente. Entretanto, Yomiko procede con su maniobra.",
-            "miniatura": "https://image.tmdb.org/t/p/original/zBn5GosAyG78v74IYAxNIw3O6Ek.jpg",
-            "url": ""
-          },
-          {
-            "titulo": "Ivy",
-            "descripcion": "Toshiro protege a Yomiko en el tren semidestruido y entra en contacto con Ivy. De repente, se ve inmerso en los dolorosos recuerdos del niño atrapado dentro.",
-            "miniatura": "https://image.tmdb.org/t/p/original/phlfTBf5Cc3yIt2KMUddjPKWe3E.jpg",
-            "url": ""
-          },
-          {
-            "titulo": "Passiflora",
-            "descripcion": "Mientras se libra una lucha de vida o muerte, Mukuru le pide a Toshiro que sean amigos. Entretanto, Yomiko hace un trato con Kudai y descubre la verdad sobre la florificación.",
-            "miniatura": "https://image.tmdb.org/t/p/original/b0Hq7wk8BwmapmrI7PdBHhvsgr6.jpg",
-            "url": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "ser-el-portal",
-    "title": "El Portal",
-    "genre": "Drama, Documental",
-    "year": 2024,
-    "seasonsCount": 1,
-    "poster": "https://image.tmdb.org/t/p/original/xw9zbZX5HmEHSTr769oiuHzND9X.jpg",
-    "link": "go:next",
-    "featured": true,
-    "posterHorizontal": "https://image.tmdb.org/t/p/original/uHOZs3gbnXohfhnCHo1qfzi1Bp1.jpg",
-    "posterVertical": "https://image.tmdb.org/t/p/original/uHOZs3gbnXohfhnCHo1qfzi1Bp1.jpg",
-    "logo": "https://image.tmdb.org/t/p/original/x8kTllGxnZSsYX4kedOb5rgHAz0.png",
-    "clasificacion": "16+",
-    "generos": [
-      "1 Temporada",
-      "Drama",
-      "Documental"
-    ],
-    "sinopsis": "En el lado más oscuro de la CDMX, mujeres en busca de una mejor vida se ven envueltas en una red de escorts online, sin imaginarse que todo culminaría en una serie de feminicidios.",
-    "trailer": "https://app.drime.cloud/api/v1/file-entries/1479251822?shareable_link=KfgALchZra03XoLua5pnepPRjevEV9",
-    "fechaEstreno": "",
-    "temporadas": [
-      {
-        "id": "1",
-        "nombre": "Temporada 1",
-        "episodios": [
-          {
-            "titulo": "No es dinero fácil",
-            "descripcion": "Kenni Finol y otras mujeres jóvenes llegan de Venezuela, Colombia y Argentina a México en busca de un futuro mejor, pero terminan atrapadas en una red de explotación sexual.",
-            "miniatura": "https://image.tmdb.org/t/p/original/bUmhmtfzVHjy0N0gXgV3InjXnk3.jpg",
-            "url": "https://app.drime.cloud/api/v1/file-entries/1473235902?shareable_link=6YOZaycFF2Fns0rLUUpsFszFF1NHQa"
-          },
-          {
-            "titulo": "Tienes una deuda",
-            "descripcion": "Se investiga el origen de Zona Divas. Una escort que se anunciaba en el portal web aparece entre las mujeres asesinadas.",
-            "miniatura": "https://image.tmdb.org/t/p/original/bCC7NlF07SwjcKOF173QZHTBzNt.jpg",
-            "url": "https://app.drime.cloud/api/v1/file-entries/1473672247?shareable_link=o8PgxjTMoc5FY5ut5wye8A2BgVLY2o"
-          },
-          {
-            "titulo": "Lágrimas de sangre",
-            "descripcion": "Algunas de las mujeres que trabajaban como escorts y se anunciaban en Zona Divas empiezan a recibir amenazas de muerte. Sintiendo los riesgos, Kenni intenta escapar.",
-            "miniatura": "https://image.tmdb.org/t/p/original/fkkEatFasONSalyc6zq13oh3hXI.jpg",
-            "url": "https://app.drime.cloud/api/v1/file-entries/1473671172?shareable_link=QBvZ4NgzoDn4lY89NntGxnmP2b08fh"
-          },
-          {
-            "titulo": "Kenni dejó una evidencia",
-            "descripcion": "Durante la investigación del feminicidio de Kenni, videos y mensajes de audio conducen a su agresor y a la red de trata con fines de explotación sexual que le trajo a México.",
-            "miniatura": "https://image.tmdb.org/t/p/original/3QXrVkLLqesqIKmIt3JkvjebN2P.jpg",
-            "url": "https://app.drime.cloud/api/v1/file-entries/1473673173?shareable_link=ACt0HqVOykEXDpN9b0ojxsYs6gtJII"
           }
         ]
       }
