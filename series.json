@@ -1,5 +1,231 @@
 [
   {
+    "id": "ser-primal",
+    "title": "Primal",
+    "genre": "Drama, Animación, Acción, Aventura, Sci-Fi, Fantasía",
+    "year": 2019,
+    "seasonsCount": 3,
+    "poster": "https://image.tmdb.org/t/p/original/evxTYlsABHvKkLBtwYqlW3HYnHw.jpg",
+    "link": "go:next",
+    "featured": true,
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/zBfnpI8883yeQkXK2kpLavHv9Yw.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/d4KJiIEMJP5HgeIxiwgdT2sDA1Y.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/l6ZQhubKmgQrmW5F8pyO7iyBAnL.png",
+    "clasificacion": "16+",
+    "generos": [
+      "3 Temporadas",
+      "Drama",
+      "Animación",
+      "Acción",
+      "Aventura",
+      "Sci-Fi",
+      "Fantasía"
+    ],
+    "sinopsis": "Un hombre de las cavernas justo en el inicio de la evolución y un dinosaurio al borde de la extinción unidos por la tragedia y una singular amistad que se convierte en la única esperanza de supervivencia en un mundo violento y primitivo.",
+    "trailer": "",
+    "fechaEstreno": "",
+    "temporadas": [
+      {
+        "id": "1",
+        "nombre": "Temporada 1",
+        "episodios": [
+          {
+            "titulo": "Spear y Fang",
+            "descripcion": "La tragedia obliga a un hombre de las cavernas y a un dinosaurio a depender el uno del otro para sobrevivir.",
+            "miniatura": "https://image.tmdb.org/t/p/original/qcn3XVRDVLz8hfKIi3FRsusC2Ph.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Serpientes de Río",
+            "descripcion": "El hombre y la bestia tienen el desafío de encontrar una manera de existir juntos.",
+            "miniatura": "https://image.tmdb.org/t/p/original/oglaSwtd6rUJhGx8SrZbxSkmLib.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Una muerte fría",
+            "descripcion": "En la dureza del invierno primordial, una manada de mamuts lanudos busca a los asesinos de uno de los suyos.",
+            "miniatura": "https://image.tmdb.org/t/p/original/6Ay9aUnc9sie5SVAyjd1hKF2gqF.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Terror bajo la luna de sangre",
+            "descripcion": "Los horrores de la noche roja desafían a Spear y Fang por su supervivencia.",
+            "miniatura": "https://image.tmdb.org/t/p/original/rKCA6CVF4GmiJIBM1gWU4TWS7ZO.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Furia de los hombres simio",
+            "descripcion": "Un oasis de paz solo conduce a un ataque brutal de una tribu despiadada de hombres simiescos.",
+            "miniatura": "https://image.tmdb.org/t/p/original/esIlom0ol26MidHSjKH4dGITMfy.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Plaga de la locura",
+            "descripcion": "Un saurópodo enfermo e imparable ha puesto el ojo en dos nuevas presas",
+            "miniatura": "https://image.tmdb.org/t/p/original/gpdyvVABXttNZNTZlfdCiMyZgpM.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Rastro de presa",
+            "descripcion": "Spear lucha para ayudar a Fang a recuperar la salud y escapar de los carroñeros del mundo primordial.",
+            "miniatura": "https://image.tmdb.org/t/p/original/tStgzaHz2zq18SwjhpwhxSHGixq.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Aquelarre",
+            "descripcion": "Una tribu de mujeres misteriosas y primitivas busca promover su asamblea usando magia oscura en Spear y Fang.",
+            "miniatura": "https://image.tmdb.org/t/p/original/qMfYYnCAWELZdRQqZlssARb5zaL.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Un terror jamás visto",
+            "descripcion": "Spear y Fang son seguidos en la noche por un horror invisible.",
+            "miniatura": "https://image.tmdb.org/t/p/original/munn86Z1Fsol3wyCTjK5ONq8KjW.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Esclavo del escorpión",
+            "descripcion": "Spear y Fang se enfrentan a un humano más desarrollado que nunca antes encontraron.",
+            "miniatura": "https://image.tmdb.org/t/p/original/1V7X6M4Gg5UlOrv0tsTCnTemPOI.jpg",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "nombre": "Temporada 2",
+        "episodios": [
+          {
+            "titulo": "Mar de la Desesperación",
+            "descripcion": "Spear y Fang ven como se va el barco que lleva a Mira, así que deciden hacer una balsa y seguirla, enfrentando toda clase de peligros.",
+            "miniatura": "https://image.tmdb.org/t/p/original/8IjhFJoUDkk0WKAcMtRwRIO4ysv.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Sombra del Destino",
+            "descripcion": "Luego que una tormenta los separó, Spear llega donde una tribu de humanos que lo cura, mientras por otro lado Fang encuentra lo que parece ser otro Tyrannosaurus rex.",
+            "miniatura": "https://image.tmdb.org/t/p/original/edQ7P3Z9SOGBtOpjmWWGNsQ2hO6.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Amanecer del Hombre",
+            "descripcion": "En su búsqueda de Mira, Spear y Fang llegan a una cueva con arte rupestre, mientras tanto son interceptados por unos hombres misteriosos.",
+            "miniatura": "https://image.tmdb.org/t/p/original/wYKEey3JqNALfgwy727Xbvn9M0X.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "El Velo Rojo",
+            "descripcion": "Al ser descubiertos en el campamento, la batalla es inminente y brutal, aparece un nuevo enemigo.",
+            "miniatura": "https://image.tmdb.org/t/p/original/tNM2xO4anGDXNxm30WThHZYeIYU.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "La Teoría Primal",
+            "descripcion": "Una noche de horrores revela la verdadera naturaleza del origen del hombre.",
+            "miniatura": "https://image.tmdb.org/t/p/original/uUAuexZBbX3tRoHvtVkYYG43HLf.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Vidarr",
+            "descripcion": "Spear, Fang y Mira son perseguidos por los últimos sobrevivientes del pueblo diezmado por su carnicería.",
+            "miniatura": "https://image.tmdb.org/t/p/original/At5tQO6WadccfkJBlZFhLpljrMz.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "El Coloso, Parte I",
+            "descripcion": "El viaje a casa de Spear, Fang y Mira se ve amenazado después de encontrarse con una misteriosa amenaza en el mar.",
+            "miniatura": "https://image.tmdb.org/t/p/original/yM6amSYw0iA8RLQpXtMkfjLFYcL.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "El Coloso, Parte II",
+            "descripcion": "Spear y Fang se utilizan como instrumentos de guerra para la tiránica reina de un formidable buque de guerra, el Coloso.",
+            "miniatura": "https://image.tmdb.org/t/p/original/cxKe34nUmsibiGJApdoj0RNko0Y.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "El Coloso, Parte III",
+            "descripcion": "Spear, Fang y Mira harán todo lo posible por escapar del Colossaeus y de la Reina, que está decidida a destruirlos.",
+            "miniatura": "https://image.tmdb.org/t/p/original/uZYJhwY6TZQqmz5hTHAD0W0B3qN.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Ecos de la Eternidad",
+            "descripcion": "Una vieja venganza vuelve a causar estragos.",
+            "miniatura": "https://image.tmdb.org/t/p/original/a1WWYeA1FsMYQTMBKYQyVwcQskU.jpg",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "id": "3",
+        "nombre": "Temporada 3",
+        "episodios": [
+          {
+            "titulo": "Venganza de Muerte",
+            "descripcion": "El cuerpo inerte de Spear vuelve a la vida para llevar a cabo una venganza brutal.",
+            "miniatura": "https://image.tmdb.org/t/p/original/gDbj7WMnpfWZn78O5O0SSqvuwBO.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Reino del Dolor",
+            "descripcion": "Un Spear convertido en zombi deambula sin rumbo y sin propósito hasta que un sonido lejano despierta algo en lo más profundo de su ser y lo llama como un faro del pasado.",
+            "miniatura": "https://image.tmdb.org/t/p/original/ut6vPgxvlmZbydtf3Dq0hycSoQ8.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Festín de Carne",
+            "descripcion": "Spear siente la necesidad de seguir a una criatura muy familiar que lo lleva a hacer un descubrimiento espeluznante.",
+            "miniatura": "https://image.tmdb.org/t/p/original/oUHXdBrkUtGri0ZR0y3hDsNl65S.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Presas de los Salvajes",
+            "descripcion": "Un grupo de criaturas horribles ataca una aldea y obliga a los aldeanos a huir.",
+            "miniatura": "https://image.tmdb.org/t/p/original/jCr4YoL6eoJ9Qv7L3T6UFFhMC3u.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Los Muertos No Proyectan Sombra",
+            "descripcion": "Las ramificaciones del regreso de Spear de entre los muertos reverberan en el mundo que una vez conoció.",
+            "miniatura": "https://image.tmdb.org/t/p/original/pD1F3l6McTA8zNgV7xbJeUGsTey.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Caverna De Los Horrores",
+            "descripcion": "Un equipo de rescate hace un descubrimiento aterrador mientras intenta salvar a unos aldeanos de una manada de horribles criaturas parecidas a las hienas.",
+            "miniatura": "https://image.tmdb.org/t/p/original/2sF4xw5bT3abVyYyM74KxVVOgL5.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "El Corazón Del No Muerto",
+            "descripcion": "El mundo de Spear se desmorona cuando todos lo rechazan, y finalmente se da cuenta de en qué se ha convertido.",
+            "miniatura": "https://image.tmdb.org/t/p/original/vGe29lp5MVmKhqgahQ8wXdh6d9Q.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "El Río de la Vida",
+            "descripcion": "Spear encuentra un nuevo camino después de conocer una tribu primitiva olvidada por el tiempo.",
+            "miniatura": "https://image.tmdb.org/t/p/original/oDBFbSg7Oznp73mM7KCCaeB40mp.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "La Corona Hueca",
+            "descripcion": "Spear comienza a cuestionarse su nueva vida con el pueblo de Black River.",
+            "miniatura": "https://image.tmdb.org/t/p/original/mOgsnN3pq3qPo3uoW07ZKKcPHMl.jpg",
+            "url": ""
+          },
+          {
+            "titulo": "Un Eco de Eternidad",
+            "descripcion": "Spear se ve envuelto en una batalla épica para apaciguar la sed de sangre del pueblo de Black River.",
+            "miniatura": "https://image.tmdb.org/t/p/original/5mW71VCXvs9FAsFGkaJX7J5uMHm.jpg",
+            "url": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "ser-mikami-la-cazafantasmas",
     "title": "Mikami La cazafantasmas",
     "genre": "Animación, Sci-Fi & Fantasy, Comedia",
