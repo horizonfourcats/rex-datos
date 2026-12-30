@@ -7,7 +7,8 @@
         "RT",
         "Exitosa",
         "RPP",
-        "latina"
+        "latina",
+        "panamericana"
       ]
     },
     {
@@ -15,8 +16,7 @@
       "stationIds": [
         "america",
         "atv",
-        "Exitosa",
-        "panamericana"
+        "Exitosa"
       ]
     },
     {
@@ -70,7 +70,13 @@
       "name": "Panamericana",
       "img": "https://i.imgur.com/YwFCaKn.png",
       "link": "go:pana",
-      "genre": "Noticias"
+      "genre": "Noticias",
+      "calidad": "HD",
+      "pais": "Perú",
+      "sinopsis": "Descubre las últimas noticias y acontecimientos en Perú y el mundo. Panamericana TV te ofrece cobertura en tiempo real, análisis y reportajes exclusivos.",
+      "posterHorizontal": "https://i.imgur.com/hqJk8oT.jpeg",
+      "logo": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F07%2F84%2F7847901_1973CBE392F677D8.png&height=2000&resize=RATIO&format=WEBP",
+      "streamUrl": "https://live-evg20.tv360.bitel.com.pe/i7gW3KQ7OLX5Ove5NGiilw/1798698777/bitel/Panamericana-UDP_abr/playlist.m3u8?manifestfilter=video_bitrate:1-4000000&uid=21057"
     },
     "atv": {
       "name": "ATV",
