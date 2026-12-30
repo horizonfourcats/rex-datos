@@ -25,17 +25,19 @@
     "endDate": ""
   },
   {
-    "type": "movie",
+    "type": "channel",
+    "targetId": "panamericana",
+    "seriesId": "",
     "logo": "https://i.imgur.com/FRCidxR.png",
     "title": "Buenos días, Perú",
     "subtitle": "Buenos días, Perú",
     "desc": "Un matutino por excelencia de la televisión peruana con información de la actualidad nacional e internacional.",
     "img": "https://i.imgur.com/OGf8j2N.png",
     "imgMobile": "https://i.imgur.com/0L0hVkf.png",
-    "link": "go:tvev",
+    "link": "#canal-panamericana",
     "tag": "EN VIVO",
     "meta": "Noticias · 2026 · Perú",
-    "buttonText": "VER AHORA",
+    "buttonText": "VER EN VIVO",
     "showDays": [
       1,
       2,
