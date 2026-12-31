@@ -32,9 +32,7 @@
     },
     {
       "title": "Cultural y Naturaleza",
-      "stationIds": [
-        "lovenature"
-      ]
+      "stationIds": []
     },
     {
       "title": "Cultural",
@@ -53,6 +51,12 @@
       "title": "Internacional",
       "stationIds": [
         "DW"
+      ]
+    },
+    {
+      "title": "Naturaleza",
+      "stationIds": [
+        "lovenature"
       ]
     }
   ],
@@ -91,7 +95,13 @@
       "name": "Love Nature",
       "img": "https://i.imgur.com/PCNMJs6.png",
       "link": "go:ln",
-      "genre": "Cultural"
+      "genre": "Naturaleza",
+      "calidad": "HD",
+      "pais": "",
+      "sinopsis": "",
+      "posterHorizontal": "",
+      "logo": "",
+      "streamUrl": ""
     },
     "panamericana": {
       "name": "Panamericana",
