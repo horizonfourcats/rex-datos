@@ -151,7 +151,7 @@
     "id": "slide-cat-entretenimiento",
     "title": "Entretenimiento",
     "subtitle": "",
-    "active": true,
+    "active": false,
     "items": [
       {
         "type": "channel",
