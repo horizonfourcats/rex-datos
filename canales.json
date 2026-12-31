@@ -65,11 +65,15 @@
       "img": "https://i.imgur.com/xBNIfRt.png",
       "link": "go:ps",
       "genre": "Naturaleza",
+      "homeSlides": [
+        "slide-cat-naturaleza"
+      ],
       "calidad": "HD",
       "pais": "",
       "sinopsis": "",
-      "posterHorizontal": "",
-      "logo": "",
+      "posterHorizontal": "https://tv.lovenature.com/wp-content/uploads/2025/12/Tusker_BrotherhoodofElephants_KeyArt_1920x1080_clean-e1770394803846.jpg",
+      "posterVertical": "https://tv.lovenature.com/wp-content/uploads/2025/12/SecretsoftheEnchantedWaters_KeyArt_1920x1080_clean.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/o7DdydnQqkz9Dj26mx6HrWHRaWa.svg",
       "streamUrl": "https://live-evg10.tv360.bitel.com.pe/bitel/planetasalvajeSRT-TRA/playlist.m3u8?manifestfilter=video_bitrate:1-4000000&uid=21057"
     },
     "clarosports": {
