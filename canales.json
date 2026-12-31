@@ -3,21 +3,21 @@
     {
       "title": "Noticias",
       "stationIds": [
-        "DW",
-        "RT",
-        "Exitosa",
-        "RPP",
-        "latina",
         "panamericana",
-        "atv"
+        "latina",
+        "atv",
+        "DW",
+        "RPP",
+        "Exitosa",
+        "RT"
       ]
     },
     {
       "title": "TV Peruana",
       "stationIds": [
+        "atv",
         "america",
-        "Exitosa",
-        "atv"
+        "Exitosa"
       ]
     },
     {
@@ -95,18 +95,6 @@
       "logo": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F07%2F84%2F7847901_1973CBE392F677D8.png&height=2000&resize=RATIO&format=WEBP",
       "streamUrl": "https://live-evg20.tv360.bitel.com.pe/i7gW3KQ7OLX5Ove5NGiilw/1798698777/bitel/Panamericana-UDP_abr/playlist.m3u8?manifestfilter=video_bitrate:1-4000000&uid=21057"
     },
-    "atv": {
-      "name": "ATV",
-      "img": "https://i.imgur.com/8ghhYHh.png",
-      "link": "go:atv",
-      "genre": "Noticias, TV Peruana, Entretenimiento",
-      "calidad": "HD",
-      "pais": "Perú",
-      "sinopsis": "Disfruta del canal con mayor cobertura del Perú. Estamos en vivo con las últimas noticias y la mejor programación.",
-      "posterHorizontal": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F14%2F73%2F14735586_967A17C419DF87CB.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
-      "logo": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F07%2F52%2F7527586_32E6A6179D3F9DDF.png&height=2000&resize=RATIO&format=WEBP",
-      "streamUrl": "https://ddycmnicl95kp.cloudfront.net/live/1wk5g7itgjof/master.m3u8#https://ddycmnicl95kp.cloudfront.net/live/rxpkq0a6hqzq/master.m3u8"
-    },
     "latina": {
       "name": "Latina",
       "img": "https://i.imgur.com/x4HJ7ze.png",
@@ -118,6 +106,18 @@
       "posterHorizontal": "https://i.imgur.com/i6eZQw0.jpeg",
       "logo": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F27%2F21277546_686A447459BDB5C2.png&height=2000&resize=RATIO&format=WEBP",
       "streamUrl": "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8?did=b2170111612168eee0b9e317d"
+    },
+    "atv": {
+      "name": "ATV",
+      "img": "https://i.imgur.com/8ghhYHh.png",
+      "link": "go:atv",
+      "genre": "Noticias, TV Peruana, Entretenimiento",
+      "calidad": "HD",
+      "pais": "Perú",
+      "sinopsis": "Disfruta del canal con mayor cobertura del Perú. Estamos en vivo con las últimas noticias y la mejor programación.",
+      "posterHorizontal": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F14%2F73%2F14735586_967A17C419DF87CB.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
+      "logo": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F07%2F52%2F7527586_32E6A6179D3F9DDF.png&height=2000&resize=RATIO&format=WEBP",
+      "streamUrl": "https://ddycmnicl95kp.cloudfront.net/live/1wk5g7itgjof/master.m3u8#https://ddycmnicl95kp.cloudfront.net/live/rxpkq0a6hqzq/master.m3u8"
     },
     "america": {
       "name": "América TV",
