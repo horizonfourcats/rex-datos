@@ -5,20 +5,20 @@
       "stationIds": [
         "latina",
         "atv",
-        "Exitosa",
         "RT",
         "america",
         "panamericana",
         "DW",
-        "RPP"
+        "RPP",
+        "Exitosa"
       ]
     },
     {
       "title": "TV Peruana",
       "stationIds": [
         "atv",
-        "Exitosa",
-        "america"
+        "america",
+        "Exitosa"
       ]
     },
     {
@@ -26,7 +26,8 @@
       "stationIds": [
         "clarosports",
         "redbulltv",
-        "RPP"
+        "RPP",
+        "Exitosa"
       ]
     },
     {
@@ -168,7 +169,13 @@
       "name": "Exitosa",
       "img": "https://i.imgur.com/HQDPgox.png",
       "link": "go:exitosa",
-      "genre": "Noticias"
+      "genre": "Noticias, TV Peruana, Deportes",
+      "calidad": "HD",
+      "pais": "",
+      "sinopsis": "Encuentra las últimas noticias del Perú y el mundo en Exitosa. Toda la información de política, mundo, economía, deportes, cultura, espectáculos ...",
+      "posterHorizontal": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F20%2F75%2F20755631_F0CA065792060F2E.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
+      "logo": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F10%2F60%2F10602425_AA2B8193B3AB311E.png&height=2000&resize=RATIO&format=WEBP",
+      "streamUrl": "https://luna-4-video.mediaserver.digital/exitosatv_233b-4b49-a726-5a451262/index.m3u8"
     },
     "RT": {
       "name": "RT",
