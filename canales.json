@@ -5,12 +5,12 @@
       "stationIds": [
         "latina",
         "atv",
-        "DW",
         "RPP",
         "Exitosa",
         "RT",
         "america",
-        "panamericana"
+        "panamericana",
+        "DW"
       ]
     },
     {
@@ -45,6 +45,12 @@
       "stationIds": [
         "atv",
         "america"
+      ]
+    },
+    {
+      "title": "Internacional",
+      "stationIds": [
+        "DW"
       ]
     }
   ],
@@ -137,7 +143,13 @@
       "name": "DW",
       "img": "https://i.imgur.com/SsHuaqB.png",
       "link": "go:dw",
-      "genre": "Noticias"
+      "genre": "Noticias, Internacional",
+      "calidad": "HD",
+      "pais": "",
+      "sinopsis": "Infórmese de todo lo que sucede en América Latina y el mundo a través de DW en Español.",
+      "posterHorizontal": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F13%2F00%2F13009750_32E9C39F1E2BA9F6.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
+      "logo": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F16%2F01%2F16016380_D34576BC9F253240.png&height=2000&resize=RATIO&format=WEBP",
+      "streamUrl": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream05/streamPlaylist.m3u8"
     },
     "RPP": {
       "name": "RPP",
