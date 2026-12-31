@@ -1,5 +1,23 @@
 [
   {
+    "id": "mov-el-gran-gatsby",
+    "title": "El gran Gatsby",
+    "genre": "Drama, Romance",
+    "year": 2013,
+    "duracion": "2h 23m",
+    "clasificacion": "B",
+    "fechaEstreno": "",
+    "sinopsis": "Nueva York, años 20. En la alta sociedad norteamericana, llama la atención la presencia de Jay Gatsby, un hombre misterioso e inmensamente rico, al que todos consideran un advenedizo, lo que no impide que acudan a sus fastuosas fiestas en su gran mansión de Long Island. Gatsby vive obsesionado con la idea de recuperar al amor que dejó escapar años atrás. Para ello se hará amigo de su vecino recién llegado, el joven Nick Carraway.",
+    "poster": "https://image.tmdb.org/t/p/original/j4lLlVyOLzNVlLcBz6UGsAvSG2V.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/cf4YmtSnNhdG7s9ERmXyaDEznEw.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/j4lLlVyOLzNVlLcBz6UGsAvSG2V.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/w0XWGLJxam3XAeHuPSvk8Eq0EZm.png",
+    "trailer": "https://www.youtube.com/watch?v=l6yANES3TMM",
+    "videoUrl": "https://vod-evg1.tv360.bitel.com.pe/e_c7PRi9aPDyWUJCPxBECA/1798761540/peru-video/2024/08/27/21/5d9539b6/5d9539b6-0000-4d24-b7ee-18681ca86805_6.m3u8?uid=21057",
+    "link": "go:elgrangatsby",
+    "featured": true
+  },
+  {
     "id": "mov-diario-de-una-pasi-n",
     "title": "Diario de una pasión",
     "genre": "Romance, Drama",
