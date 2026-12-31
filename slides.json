@@ -167,7 +167,7 @@
     "id": "slide-cat-internacional",
     "title": "Internacional",
     "subtitle": "",
-    "active": true,
+    "active": false,
     "items": [
       {
         "type": "channel",
