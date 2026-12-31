@@ -30,8 +30,13 @@
     {
       "title": "Cultural y Naturaleza",
       "stationIds": [
-        "planeta salvaje",
         "lovenature"
+      ]
+    },
+    {
+      "title": "Cultural",
+      "stationIds": [
+        "planeta salvaje"
       ]
     }
   ],
@@ -40,7 +45,13 @@
       "name": "Planeta Salvaje",
       "img": "https://i.imgur.com/xBNIfRt.png",
       "link": "go:ps",
-      "genre": "Cultural"
+      "genre": "Cultural",
+      "calidad": "HD",
+      "pais": "",
+      "sinopsis": "",
+      "posterHorizontal": "",
+      "logo": "",
+      "streamUrl": "https://live-evg10.tv360.bitel.com.pe/bitel/planetasalvajeSRT-TRA/playlist.m3u8?manifestfilter=video_bitrate:1-4000000&uid=21057"
     },
     "cazetv": {
       "name": "Cazé TV",
