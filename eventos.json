@@ -5,8 +5,8 @@
     "categoria": "NBA",
     "sinopsis": "Mira a los Denver Nuggets contra los Minnesota Timberwolves en vivo desde Minneapolis.",
     "img": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1b00cf05-09e6-4991-bfd8-0f6fb6851d7b/35/HERO-16X9/es-419/288x91._UR1920,1080_SX1920_FMavif_PQ65_.jpg",
-    "networkLogo": "https://m.media-amazon.com/images/S/sonata-images-prod/US_SVOD_NBA26_1231_Thursday/f3738b5a-2448-4ac8-b2c0-238d7363fffb._BR-6_AC_SX1000_FMwebp_.png",
-    "streamUrl": "https://p19-oec-general-useast5.indianservers.st/secure/fgViGSxuJRDSvdqppBcYXifvwPWNOdJN/1798740000/1798768800/nba_minnesotatimberwolves_national_540p/index.m3u8",
+    "networkLogo": "https://1000logos.net/wp-content/uploads/2017/04/NBA-Logo.png",
+    "streamUrl": "https://bharat.indianservers.st/secure/iRwgkgyQvWasBjzzJebNufZSGudbjzWp/1798740000/1798768800/nba_minnesotatimberwolves_national_540p/index.m3u8",
     "startTime": "2026-12-31T16:00:00-05:00",
     "endTime": "2026-12-31T18:30:00-05:00",
     "link": "go:next"
