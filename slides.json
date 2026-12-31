@@ -22,5 +22,173 @@
         "id": "ser-el-portal"
       }
     ]
+  },
+  {
+    "id": "slide-peliculas-destacadas",
+    "title": "Películas Destacadas",
+    "subtitle": "",
+    "active": true,
+    "items": [
+      {
+        "type": "movie",
+        "id": "mov-el-gran-gatsby"
+      },
+      {
+        "type": "movie",
+        "id": "mov-clayface"
+      },
+      {
+        "type": "movie",
+        "id": "mov-obsesi-n"
+      },
+      {
+        "type": "movie",
+        "id": "mov-ray-gunn"
+      }
+    ]
+  },
+  {
+    "id": "slide-series-destacadas",
+    "title": "Series Destacadas",
+    "subtitle": "",
+    "active": true,
+    "items": [
+      {
+        "type": "series",
+        "id": "ser-fool-night"
+      },
+      {
+        "type": "series",
+        "id": "ser-el-portal"
+      }
+    ]
+  },
+  {
+    "id": "slide-cat-noticias",
+    "title": "Noticias",
+    "subtitle": "",
+    "active": true,
+    "items": [
+      {
+        "type": "channel",
+        "id": "latina"
+      },
+      {
+        "type": "channel",
+        "id": "atv"
+      },
+      {
+        "type": "channel",
+        "id": "RT"
+      },
+      {
+        "type": "channel",
+        "id": "america"
+      },
+      {
+        "type": "channel",
+        "id": "panamericana"
+      },
+      {
+        "type": "channel",
+        "id": "DW"
+      },
+      {
+        "type": "channel",
+        "id": "RPP"
+      },
+      {
+        "type": "channel",
+        "id": "Exitosa"
+      }
+    ]
+  },
+  {
+    "id": "slide-cat-tv-peruana",
+    "title": "TV Peruana",
+    "subtitle": "",
+    "active": true,
+    "items": [
+      {
+        "type": "channel",
+        "id": "atv"
+      },
+      {
+        "type": "channel",
+        "id": "america"
+      },
+      {
+        "type": "channel",
+        "id": "Exitosa"
+      }
+    ]
+  },
+  {
+    "id": "slide-cat-deportes",
+    "title": "Deportes",
+    "subtitle": "",
+    "active": true,
+    "items": [
+      {
+        "type": "channel",
+        "id": "clarosports"
+      },
+      {
+        "type": "channel",
+        "id": "redbulltv"
+      },
+      {
+        "type": "channel",
+        "id": "RPP"
+      },
+      {
+        "type": "channel",
+        "id": "Exitosa"
+      }
+    ]
+  },
+  {
+    "id": "slide-cat-entretenimiento",
+    "title": "Entretenimiento",
+    "subtitle": "",
+    "active": true,
+    "items": [
+      {
+        "type": "channel",
+        "id": "atv"
+      },
+      {
+        "type": "channel",
+        "id": "america"
+      }
+    ]
+  },
+  {
+    "id": "slide-cat-internacional",
+    "title": "Internacional",
+    "subtitle": "",
+    "active": true,
+    "items": [
+      {
+        "type": "channel",
+        "id": "DW"
+      }
+    ]
+  },
+  {
+    "id": "slide-cat-naturaleza",
+    "title": "Naturaleza",
+    "subtitle": "",
+    "active": true,
+    "items": [
+      {
+        "type": "channel",
+        "id": "lovenature"
+      },
+      {
+        "type": "channel",
+        "id": "planeta salvaje"
+      }
+    ]
   }
 ]
