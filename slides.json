@@ -48,22 +48,6 @@
     ]
   },
   {
-    "id": "slide-series-destacadas",
-    "title": "Series Destacadas",
-    "subtitle": "",
-    "active": true,
-    "items": [
-      {
-        "type": "series",
-        "id": "ser-fool-night"
-      },
-      {
-        "type": "series",
-        "id": "ser-el-portal"
-      }
-    ]
-  },
-  {
     "id": "slide-cat-noticias",
     "title": "Noticias",
     "subtitle": "",
@@ -120,6 +104,22 @@
       {
         "type": "channel",
         "id": "Exitosa"
+      }
+    ]
+  },
+  {
+    "id": "slide-series-destacadas",
+    "title": "Nuevas series",
+    "subtitle": "",
+    "active": true,
+    "items": [
+      {
+        "type": "series",
+        "id": "ser-fool-night"
+      },
+      {
+        "type": "series",
+        "id": "ser-el-portal"
       }
     ]
   },
