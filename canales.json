@@ -9,15 +9,16 @@
         "DW",
         "RPP",
         "Exitosa",
-        "RT"
+        "RT",
+        "america"
       ]
     },
     {
       "title": "TV Peruana",
       "stationIds": [
         "atv",
-        "america",
-        "Exitosa"
+        "Exitosa",
+        "america"
       ]
     },
     {
@@ -42,7 +43,8 @@
     {
       "title": "Entretenimiento",
       "stationIds": [
-        "atv"
+        "atv",
+        "america"
       ]
     }
   ],
@@ -123,7 +125,13 @@
       "name": "América TV",
       "img": "https://i.imgur.com/I0SpVIW.png",
       "link": "go:america",
-      "genre": "Noticias"
+      "genre": "Noticias, TV Peruana, Entretenimiento",
+      "calidad": "FHD",
+      "pais": "Perú",
+      "sinopsis": "América televisión el canal número uno de la televisión peruana. Estamos en vivo brindándoles entretenimiento y noticias.",
+      "posterHorizontal": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F13%2F14%2F13148026_C96B5DFCD20C28A0.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
+      "logo": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F24%2F00%2F24000928_FED20BE111AFCF51.png&height=2000&resize=RATIO&format=WEBP",
+      "streamUrl": "https://mdstrm.com/live-stream-playlist/6099b04d9418ac082441dd74.m3u8?_=1798753938467&dnt=true&dual_render=1&player=60c2a74e0f4668082e309af4&access_token=V9rHaCF1DGH8SRVz7guoQryiO5W6kWsykrrZICSCD318S3SYenyOdEaX4oDnuw3iU1fcpmzI4bB&uid=IIQaOVTYXfDNbSdm45IqGDERTlQnCFdZ&sid=ZSawbNAN9sr94SZUfwfIHAD2y608a93T&pid=89W7FZSoen3LbT9UN3WH3pVHBVLf7FkI&an=tvgo-web-all-per&at=web-app&av=v1.0.138&sc=0&ref=tvgo.americatv.com.pe&res=432x960&ext_pb=0&CMCD=cid%3D%226099b04d9418ac082441dd74%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%2289W7FZSoen3LbT9UN3WH3pVHBVLf7FkI%22%2Csu"
     },
     "DW": {
       "name": "DW",
