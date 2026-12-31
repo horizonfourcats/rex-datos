@@ -1,5 +1,26 @@
 [
   {
+    "id": "mov-chainsaw-man-la-pel-cula-arco-de-reze",
+    "title": "Chainsaw Man – La película: Arco de Reze",
+    "genre": "Animación, Acción, Romance, Fantasía",
+    "year": 2025,
+    "duracion": "1h 40m",
+    "clasificacion": "16+",
+    "fechaEstreno": "",
+    "sinopsis": "En medio de una sangrienta guerra entre demonios, Denji enfrenta su batalla más letal y un profundo conflicto emocional tras conocer a la misteriosa Reze.",
+    "poster": "https://image.tmdb.org/t/p/original/mkU7l5MHNlzVQuCfOKcY2f1NFgy.jpg",
+    "posterHorizontal": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=100,width=3840/CurationAssets/Chainsaw%20Man/Chainsaw%20Man%20The%20Movie:%20Reze%20Arc/ChainsawManTheMovieRezeArc-KV1-UW-LTR.png",
+    "posterVertical": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=100,width=1680/CurationAssets/Chainsaw%20Man/Chainsaw%20Man%20The%20Movie:%20Reze%20Arc/ChainsawManTheMovieRezeArc-KV1-UW-Tall-Cropped.png",
+    "logo": "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=100,width=2000/CurationAssets/Chainsaw%20Man/Chainsaw%20Man%20The%20Movie:%20Reze%20Arc/ChainsawManTheMovieRezeArc-UW-Logo-EN.png",
+    "trailer": "",
+    "videoUrl": "https://ia903100.us.archive.org/27/items/d-7-h-2-h-48n-58-f-639n-473/CHRA4U6Y8IQ2EO8%C3%9175.mp4",
+    "link": "go:chainsawmanlap",
+    "featured": false,
+    "homeSlides": [
+      "slide-peliculas-destacadas"
+    ]
+  },
+  {
     "id": "mov-el-gran-gatsby",
     "title": "El gran Gatsby",
     "genre": "Drama, Romance",
