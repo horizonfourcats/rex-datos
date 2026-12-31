@@ -1,5 +1,33 @@
 [
   {
+    "type": "movie",
+    "targetId": "mov-el-gran-gatsby",
+    "seriesId": "",
+    "logo": "https://image.tmdb.org/t/p/original/aSBB1crgP3zlsmTsoj8ZBrumeI5.png",
+    "title": "El gran Gatsby",
+    "subtitle": "No puedes repetir el pasado.",
+    "desc": "Leonardo DiCaprio, Tobey Maguire y Carey Mulligan protagonizan esta suntuosa adaptación del clásico de F. Scott Fitzgerald que transcurre en los locos años 20 y sigue la vida del millonario Jay Gatsby a través de los ojos de su vecino.",
+    "img": "https://image.tmdb.org/t/p/original/yfkmqso8oYPgqYdnrEylG8gu7Qd.jpg",
+    "imgMobile": "https://image.tmdb.org/t/p/original/d9yhSFSfxKCFdeYxKYZ2G6Cf5Io.jpg",
+    "link": "#pelicula-mov-el-gran-gatsby",
+    "tag": "ESTRENO",
+    "meta": "Drama • 2013 • 13+ • 2h 23m",
+    "buttonText": "VER PELÍCULA",
+    "showDays": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "showTimeStart": "00:00",
+    "showTimeEnd": "23:59",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
     "type": "channel",
     "targetId": "latina",
     "seriesId": "",
