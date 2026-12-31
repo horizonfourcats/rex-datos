@@ -24,10 +24,10 @@
     {
       "title": "Deportes",
       "stationIds": [
-        "clarosports",
         "redbulltv",
         "RPP",
-        "Exitosa"
+        "Exitosa",
+        "clarosports"
       ]
     },
     {
@@ -76,7 +76,17 @@
       "name": "Claro Sports",
       "img": "https://i.imgur.com/6NErmrQ.png",
       "link": "go:cs",
-      "genre": "Deportes"
+      "genre": "Deportes",
+      "homeSlides": [
+        "slide-cat-deportes"
+      ],
+      "calidad": "HD",
+      "pais": "",
+      "sinopsis": "Disfruta de la mejor cobertura deportiva en Latinoamérica, producciones propias y eventos exclusivos, a través del canal Claro Sports.",
+      "posterHorizontal": "https://i.imgur.com/26kUf2c.jpeg",
+      "posterVertical": "https://i.imgur.com/26kUf2c.jpeg",
+      "logo": "https://i.imgur.com/4lw00Xh.png",
+      "streamUrl": "https://dai.google.com/linear/hls/event/_OKWx76jT7mivD6d-25QAw/master.m3u8"
     },
     "redbulltv": {
       "name": "Red Bull TV",
