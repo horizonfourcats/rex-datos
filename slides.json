@@ -190,5 +190,29 @@
         "id": "planeta salvaje"
       }
     ]
+  },
+  {
+    "id": "slide-proximamente-03o",
+    "title": "Próximamente",
+    "subtitle": "Descubre lo que llegara pronto",
+    "active": true,
+    "items": [
+      {
+        "type": "movie",
+        "id": "mov-avengers-doomsday"
+      },
+      {
+        "type": "movie",
+        "id": "mov-ray-gunn"
+      },
+      {
+        "type": "series",
+        "id": "ser-efectos-colaterales"
+      },
+      {
+        "type": "series",
+        "id": "ser-primal"
+      }
+    ]
   }
 ]
