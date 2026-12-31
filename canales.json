@@ -22,8 +22,8 @@
     {
       "title": "Deportes",
       "stationIds": [
-        "redbulltv",
-        "clarosports"
+        "clarosports",
+        "redbulltv"
       ]
     },
     {
@@ -62,7 +62,13 @@
       "name": "Red Bull TV",
       "img": "https://i.imgur.com/TrFdK5M.png",
       "link": "go:rbtv",
-      "genre": "Deportes"
+      "genre": "Deportes",
+      "calidad": "FHD",
+      "pais": "",
+      "sinopsis": "Red Bull TV es un canal de televisión internacional enfocado en deportes extremos, aventura, música y cultura urbana, famoso por sus espectaculares transmisiones en vivo de eventos mundiales y documentales de acción.",
+      "posterHorizontal": "https://i.imgur.com/WvFzKBp.jpeg",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/3/3c/Red_Bull_TV.svg/revision/latest?cb=20180423100712",
+      "streamUrl": "https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8"
     },
     "lovenature": {
       "name": "Love Nature",
