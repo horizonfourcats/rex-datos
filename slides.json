@@ -1,0 +1,26 @@
+[
+  {
+    "id": "slide-tendencias",
+    "title": "En Tendencia",
+    "subtitle": "Lo más visto esta semana",
+    "active": true,
+    "items": [
+      {
+        "type": "movie",
+        "id": "mov-clayface"
+      },
+      {
+        "type": "movie",
+        "id": "mov-el-gran-gatsby"
+      },
+      {
+        "type": "movie",
+        "id": "mov-diario-de-una-pasi-n"
+      },
+      {
+        "type": "series",
+        "id": "ser-el-portal"
+      }
+    ]
+  }
+]
