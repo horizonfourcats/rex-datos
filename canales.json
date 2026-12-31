@@ -36,9 +36,7 @@
     },
     {
       "title": "Cultural",
-      "stationIds": [
-        "planeta salvaje"
-      ]
+      "stationIds": []
     },
     {
       "title": "Entretenimiento",
@@ -56,7 +54,8 @@
     {
       "title": "Naturaleza",
       "stationIds": [
-        "lovenature"
+        "lovenature",
+        "planeta salvaje"
       ]
     }
   ],
@@ -65,7 +64,7 @@
       "name": "Planeta Salvaje",
       "img": "https://i.imgur.com/xBNIfRt.png",
       "link": "go:ps",
-      "genre": "Cultural",
+      "genre": "Naturaleza",
       "calidad": "HD",
       "pais": "",
       "sinopsis": "",
