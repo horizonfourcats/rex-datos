@@ -179,7 +179,7 @@
     "id": "slide-cat-naturaleza",
     "title": "Naturaleza",
     "subtitle": "",
-    "active": true,
+    "active": false,
     "items": [
       {
         "type": "channel",
