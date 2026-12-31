@@ -1,17 +1,5 @@
 [
   {
-    "id": "evt-celtics-vs-lakers",
-    "title": "Celtics VS. Lakers",
-    "categoria": "NBA",
-    "sinopsis": "Mira a los Boston Celtics contra los Los Angeles Lakers en vivo desde Los Angeles.",
-    "img": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.07537f57-5723-4775-9e12-2e5158933464/18/HERO-16X9/es-419/288x91._UR1920,1080_SX1920_FMavif_PQ65_.jpg",
-    "networkLogo": "https://upload.wikimedia.org/wikipedia/commons/3/3c/National_Basketball_Association_logo_2017-present.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-    "streamUrl": "",
-    "startTime": "2027-01-07T22:00:00-05:00",
-    "endTime": "2027-01-08T00:13:00-05:00",
-    "link": "go:next"
-  },
-  {
     "id": "evt-nuggets-vs-timberwolves",
     "title": "Nuggets VS. Timberwolves",
     "categoria": "NBA",
@@ -21,6 +9,18 @@
     "streamUrl": "https://bharat.indianservers.st/secure/iRwgkgyQvWasBjzzJebNufZSGudbjzWp/1798740000/1798768800/nba_minnesotatimberwolves_national_540p/index.m3u8",
     "startTime": "2026-12-31T16:00:00-05:00",
     "endTime": "2026-12-31T18:30:00-05:00",
+    "link": "go:next"
+  },
+  {
+    "id": "evt-celtics-vs-lakers",
+    "title": "Celtics VS. Lakers",
+    "categoria": "NBA",
+    "sinopsis": "Mira a los Boston Celtics contra los Los Angeles Lakers en vivo desde Los Angeles.",
+    "img": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.07537f57-5723-4775-9e12-2e5158933464/18/HERO-16X9/es-419/288x91._UR1920,1080_SX1920_FMavif_PQ65_.jpg",
+    "networkLogo": "https://upload.wikimedia.org/wikipedia/commons/3/3c/National_Basketball_Association_logo_2017-present.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "streamUrl": "",
+    "startTime": "2027-01-07T22:00:00-05:00",
+    "endTime": "2027-01-08T00:13:00-05:00",
     "link": "go:next"
   }
 ]
