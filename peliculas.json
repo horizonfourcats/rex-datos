@@ -9,14 +9,15 @@
     "fechaEstreno": "",
     "sinopsis": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado.",
     "poster": "https://image.tmdb.org/t/p/original/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
-    "posterHorizontal": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-    "posterVertical": "https://image.tmdb.org/t/p/original/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/4tjxYg2AbOzzG9G1YuiT2NzYhlH.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/zYHqyaJ5SJvAa0IZS5IS9RzJvXP.jpg",
     "logo": "https://image.tmdb.org/t/p/original/fyaOQR7bgacK0BQNgEBDeIHdKhE.png",
-    "trailer": "https://www.youtube.com/watch?v=QXibcL7-XbU",
-    "videoUrl": "",
+    "trailer": "",
+    "videoUrl": "http://216.225.195.132/movie/d927961f-e958-4704-95f5-ab82198986cd/351e706c72bdec65.mkv",
     "link": "go:spidermanunnue",
     "featured": false,
     "homeSlides": [
+      "slide-tendencias",
       "slide-peliculas-destacadas"
     ]
   },
