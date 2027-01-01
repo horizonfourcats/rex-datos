@@ -31,7 +31,7 @@
     "items": [
       {
         "type": "movie",
-        "id": "mov-el-gran-gatsby"
+        "id": "mov-avengers-doomsday"
       },
       {
         "type": "movie",
@@ -44,10 +44,6 @@
       {
         "type": "movie",
         "id": "mov-chainsaw-man-la-pel-cula-arco-de-reze"
-      },
-      {
-        "type": "movie",
-        "id": "mov-avengers-doomsday"
       }
     ]
   },
