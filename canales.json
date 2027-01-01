@@ -59,6 +59,12 @@
         "planeta salvaje",
         "lovenature"
       ]
+    },
+    {
+      "title": "Música",
+      "stationIds": [
+        "musictop"
+      ]
     }
   ],
   "channels": {
@@ -255,6 +261,20 @@
       "posterVertical": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F54%2F28548886_e1ba32e3e325afb92adf0a448f23295e.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/3/38/L1MAX-LOGO.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
       "streamUrl": "https://teveplay.net/api/stream/c7f1fa9e8148c734/index.m3u8"
+    },
+    "musictop": {
+      "name": "Musictop",
+      "img": "https://i.imgur.com/Cgp7WVT.png",
+      "link": "go:music",
+      "genre": "Música",
+      "homeSlides": [],
+      "calidad": "HD",
+      "pais": "",
+      "sinopsis": "Ahora puedes escuchar música, descubrir nuevos lanzamientos, ver videos musicales y disfrutar de tus artistas favoritos. Todos los géneros musicales en Musictop",
+      "posterHorizontal": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F21%2F23%2F21234989_458066B6AE7377C1.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
+      "posterVertical": "",
+      "logo": "",
+      "streamUrl": "https://g5.mc-hor.transport.edge-access.net/a01/ngrp:musictop-100188_all/Playlist.m3u8?sense=true"
     }
   }
 }
