@@ -1,5 +1,31 @@
 [
   {
+    "type": "channel",
+    "targetId": "RPP",
+    "seriesId": "",
+    "logo": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F07%2F84%2F7847942_805AC3336E6752E2.png&height=2000&resize=RATIO&format=WEBP",
+    "title": "La rotativa del aire: Edición mediodía",
+    "subtitle": "La rotativa del aire: Edición mediodía",
+    "desc": "Las noticias más importantes del día y un completo panorama de lo que sucede en el mundo.",
+    "img": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F17%2F13%2F17132095_01EF6E7FF7CBD120.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
+    "imgMobile": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F17%2F13%2F17132095_01EF6E7FF7CBD120.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
+    "link": "#canal-RPP",
+    "tag": "EN VIVO",
+    "meta": "Noticias • Reportaje • HD",
+    "buttonText": "VER EN VIVO",
+    "showDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "showTimeStart": "12:00",
+    "showTimeEnd": "14:30",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
     "type": "movie",
     "targetId": "mov-avengers-doomsday",
     "seriesId": "",
