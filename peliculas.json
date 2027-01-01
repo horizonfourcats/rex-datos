@@ -1,5 +1,24 @@
 [
   {
+    "id": "mov-ray-gunn",
+    "title": "Ray Gunn",
+    "genre": "Animación, Ciencia ficción, Crimen, Misterio, Familia, Noir",
+    "year": 2026,
+    "duracion": "2h",
+    "clasificacion": "14+",
+    "fechaEstreno": "",
+    "sinopsis": "En la retrofuturista Metropia, el investigador privado Ray Gunn queda envuelto en un caso que incluye muerte, áliens… y a una celebridad multifacética.",
+    "poster": "https://image.tmdb.org/t/p/original/cU8VAZLzQ1j3B8TnrAOp16E8Nmk.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/yDUiFEMdDlnCPR0nA5m965wnET1.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/xdEnDobjfy9iHP3veDT3GQeI0JC.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/vBr47Ycv36xCHXynvZpWURivg5d.png",
+    "trailer": "",
+    "videoUrl": "https://app.drime.cloud/api/v1/file-entries/1503184827?shareable_link=VxZlzB58kCHQIt3ndjMUjA2kVD4e33",
+    "link": "go:raygunn",
+    "featured": false,
+    "homeSlides": []
+  },
+  {
     "id": "mov-hab-a-una-vez-en-hollywood",
     "title": "Había una vez en Hollywood",
     "genre": "Comedia, Drama, Suspense",
@@ -43,25 +62,6 @@
     ]
   },
   {
-    "id": "mov-family-guy-happy-hell-o-ween",
-    "title": "Padre de familia Happy Hell-o-ween",
-    "genre": "Animación, Comedia, Terror",
-    "year": 2026,
-    "duracion": "22m",
-    "clasificacion": "16+",
-    "fechaEstreno": "",
-    "sinopsis": "Tras morir inesperadamente y ser enviado al Infierno, las constantes quejas de Stewie y Brian hacen que el Diablo renuncie, cediéndoles el control del Infierno.",
-    "poster": "https://image.tmdb.org/t/p/original/v4zLBCh6Gl8H4HI2rOBy0WN1qVz.jpg",
-    "posterHorizontal": "https://image.tmdb.org/t/p/original/iMx8vNPaiekbxMmn9DT7ozKOmnR.jpg",
-    "posterVertical": "https://image.tmdb.org/t/p/original/i5XAKlLzmbGsBtr8T3vyGZHkanT.jpg",
-    "logo": "https://image.tmdb.org/t/p/original/7Ov4dYYTwhFirPJ1EQYSCuUJkXL.png",
-    "trailer": "",
-    "videoUrl": "https://app.drime.cloud/api/v1/file-entries/1501316865?shareable_link=vImbjpL5cRSG4rvYaPQmK9QN6CpxIO",
-    "link": "go:familyguyhappy",
-    "featured": false,
-    "homeSlides": []
-  },
-  {
     "id": "mov-chainsaw-man-la-pel-cula-arco-de-reze",
     "title": "Chainsaw Man – La película: Arco de Reze",
     "genre": "Animación, Acción, Romance, Fantasía",
@@ -81,24 +81,6 @@
     "homeSlides": [
       "slide-peliculas-destacadas"
     ]
-  },
-  {
-    "id": "mov-el-gran-gatsby",
-    "title": "El gran Gatsby",
-    "genre": "Drama, Romance",
-    "year": 2013,
-    "duracion": "2h 23m",
-    "clasificacion": "B",
-    "fechaEstreno": "",
-    "sinopsis": "Leonardo DiCaprio, Tobey Maguire y Carey Mulligan protagonizan esta suntuosa adaptación del clásico de F. Scott Fitzgerald que transcurre en los locos años 20 y sigue la vida del millonario Jay Gatsby a través de los ojos de su vecino.",
-    "poster": "https://image.tmdb.org/t/p/original/j4lLlVyOLzNVlLcBz6UGsAvSG2V.jpg",
-    "posterHorizontal": "https://image.tmdb.org/t/p/original/yfkmqso8oYPgqYdnrEylG8gu7Qd.jpg",
-    "posterVertical": "https://image.tmdb.org/t/p/original/d9yhSFSfxKCFdeYxKYZ2G6Cf5Io.jpg",
-    "logo": "https://image.tmdb.org/t/p/original/aSBB1crgP3zlsmTsoj8ZBrumeI5.png",
-    "trailer": "",
-    "videoUrl": "https://vod-evg1.tv360.bitel.com.pe/e_c7PRi9aPDyWUJCPxBECA/1798761540/peru-video/2024/08/27/21/5d9539b6/5d9539b6-0000-4d24-b7ee-18681ca86805_6.m3u8?uid=21057",
-    "link": "go:elgrangatsby",
-    "featured": true
   },
   {
     "id": "mov-avengers-doomsday",
@@ -159,22 +141,40 @@
     "featured": true
   },
   {
-    "id": "mov-ray-gunn",
-    "title": "Ray Gunn",
-    "genre": "Animación, Ciencia ficción, Crimen, Misterio, Familia, Noir",
+    "id": "mov-family-guy-happy-hell-o-ween",
+    "title": "Padre de familia Happy Hell-o-ween",
+    "genre": "Animación, Comedia, Terror",
     "year": 2026,
-    "duracion": "2h",
-    "clasificacion": "14+",
+    "duracion": "22m",
+    "clasificacion": "16+",
     "fechaEstreno": "",
-    "sinopsis": "En la retrofuturista Metropia, el investigador privado Ray Gunn queda envuelto en un caso que incluye muerte, áliens… y a una celebridad multifacética.",
-    "poster": "https://image.tmdb.org/t/p/original/cU8VAZLzQ1j3B8TnrAOp16E8Nmk.jpg",
-    "posterHorizontal": "https://image.tmdb.org/t/p/original/yDUiFEMdDlnCPR0nA5m965wnET1.jpg",
-    "posterVertical": "https://image.tmdb.org/t/p/original/xdEnDobjfy9iHP3veDT3GQeI0JC.jpg",
-    "logo": "https://image.tmdb.org/t/p/original/vBr47Ycv36xCHXynvZpWURivg5d.png",
+    "sinopsis": "Tras morir inesperadamente y ser enviado al Infierno, las constantes quejas de Stewie y Brian hacen que el Diablo renuncie, cediéndoles el control del Infierno.",
+    "poster": "https://image.tmdb.org/t/p/original/v4zLBCh6Gl8H4HI2rOBy0WN1qVz.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/iMx8vNPaiekbxMmn9DT7ozKOmnR.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/i5XAKlLzmbGsBtr8T3vyGZHkanT.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/7Ov4dYYTwhFirPJ1EQYSCuUJkXL.png",
     "trailer": "",
-    "videoUrl": "https://app.drime.cloud/api/v1/file-entries/1503184827?shareable_link=VxZlzB58kCHQIt3ndjMUjA2kVD4e33",
-    "link": "go:raygunn",
+    "videoUrl": "https://app.drime.cloud/api/v1/file-entries/1501316865?shareable_link=vImbjpL5cRSG4rvYaPQmK9QN6CpxIO",
+    "link": "go:familyguyhappy",
     "featured": false,
     "homeSlides": []
+  },
+  {
+    "id": "mov-el-gran-gatsby",
+    "title": "El gran Gatsby",
+    "genre": "Drama, Romance",
+    "year": 2013,
+    "duracion": "2h 23m",
+    "clasificacion": "B",
+    "fechaEstreno": "",
+    "sinopsis": "Leonardo DiCaprio, Tobey Maguire y Carey Mulligan protagonizan esta suntuosa adaptación del clásico de F. Scott Fitzgerald que transcurre en los locos años 20 y sigue la vida del millonario Jay Gatsby a través de los ojos de su vecino.",
+    "poster": "https://image.tmdb.org/t/p/original/j4lLlVyOLzNVlLcBz6UGsAvSG2V.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/yfkmqso8oYPgqYdnrEylG8gu7Qd.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/d9yhSFSfxKCFdeYxKYZ2G6Cf5Io.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/aSBB1crgP3zlsmTsoj8ZBrumeI5.png",
+    "trailer": "",
+    "videoUrl": "https://vod-evg1.tv360.bitel.com.pe/e_c7PRi9aPDyWUJCPxBECA/1798761540/peru-video/2024/08/27/21/5d9539b6/5d9539b6-0000-4d24-b7ee-18681ca86805_6.m3u8?uid=21057",
+    "link": "go:elgrangatsby",
+    "featured": true
   }
 ]
