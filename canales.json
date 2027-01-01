@@ -4,13 +4,13 @@
       "title": "Noticias",
       "stationIds": [
         "atv",
-        "RT",
         "america",
         "DW",
         "RPP",
         "Exitosa",
         "latina",
-        "panamericana"
+        "panamericana",
+        "RT"
       ]
     },
     {
@@ -49,7 +49,8 @@
     {
       "title": "Internacional",
       "stationIds": [
-        "DW"
+        "DW",
+        "RT"
       ]
     },
     {
@@ -221,7 +222,18 @@
       "name": "RT",
       "img": "https://i.imgur.com/PtUZy7A.png",
       "link": "go:rt",
-      "genre": "Noticias"
+      "genre": "Noticias, Internacional",
+      "homeSlides": [
+        "slide-cat-noticias",
+        "slide-cat-internacional"
+      ],
+      "calidad": "HD",
+      "pais": "",
+      "sinopsis": "RT ofrece una alternativa real en el mundo de la información. Las noticias de las que no hablan los principales canales internacionales.",
+      "posterHorizontal": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F14%2F73%2F14735586_967A17C419DF87CB.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
+      "posterVertical": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F14%2F73%2F14735586_967A17C419DF87CB.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
+      "logo": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F23%2F81%2F23812312_EFB32EDF197CFC24.png&height=2000&resize=RATIO&format=WEBP",
+      "streamUrl": "https://rt-esp.rttv.com/dvr/rtesp/playlist_4500Kb.m3u8"
     },
     "l1max": {
       "name": "L1 MAX",
