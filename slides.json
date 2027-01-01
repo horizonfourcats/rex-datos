@@ -31,6 +31,10 @@
     "items": [
       {
         "type": "movie",
+        "id": "mov-family-guy-happy-hell-o-ween"
+      },
+      {
+        "type": "movie",
         "id": "mov-avengers-doomsday"
       },
       {
@@ -44,10 +48,6 @@
       {
         "type": "movie",
         "id": "mov-chainsaw-man-la-pel-cula-arco-de-reze"
-      },
-      {
-        "type": "movie",
-        "id": "mov-family-guy-happy-hell-o-ween"
       }
     ]
   },
