@@ -6,11 +6,11 @@
         "atv",
         "america",
         "DW",
-        "RPP",
         "Exitosa",
         "latina",
         "panamericana",
-        "RT"
+        "RT",
+        "RPP"
       ]
     },
     {
@@ -24,11 +24,11 @@
     {
       "title": "Deportes",
       "stationIds": [
-        "RPP",
         "Exitosa",
         "clarosports",
         "redbulltv",
-        "l1max"
+        "l1max",
+        "RPP"
       ]
     },
     {
@@ -199,12 +199,17 @@
       "img": "https://i.imgur.com/Q5YE3qt.png",
       "link": "go:rpp",
       "genre": "Noticias, Deportes",
+      "homeSlides": [
+        "slide-cat-noticias",
+        "slide-cat-deportes"
+      ],
       "calidad": "FHD",
       "pais": "Perú",
       "sinopsis": "RPP tiene las últimas noticias sobre política, futbol y farándula nacional e internacional. Ediciones regionales y de todo el Perú.",
       "posterHorizontal": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F17%2F20%2F17203841_453F81CE1256ECD8.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
+      "posterVertical": "",
       "logo": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F07%2F84%2F7847942_805AC3336E6752E2.png&height=2000&resize=RATIO&format=WEBP",
-      "streamUrl": "https://dai.google.com/linear/hls/pa/event/LIxDWCRXQWiMvDmmq8_zgw/stream/bf0fdb83-3e9e-4c72-b588-f68e466e3be7:SCL2/master.m3u8"
+      "streamUrl": "https://tr-netcdn.bitel.com.pe/netcdn-live-7/bitel/rpp_abr/playlist.m3u8?timestamp=1798848339&wmt=0&token=c6ee2c0bb353ff67e0e94a4e9749d3f8&manifestfilter=video_bitrate:1-4000000&uid=21057"
     },
     "Exitosa": {
       "name": "Exitosa",
