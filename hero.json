@@ -1,5 +1,33 @@
 [
   {
+    "type": "movie",
+    "targetId": "mov-spider-man-un-nuevo-d-a",
+    "seriesId": "",
+    "logo": "https://image.tmdb.org/t/p/original/fyaOQR7bgacK0BQNgEBDeIHdKhE.png",
+    "title": "SPIDER-MAN: UN NUEVO DÍA",
+    "subtitle": "",
+    "desc": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado.",
+    "img": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/ac8145d1-80de-468c-9b74-f17672ae9f19/2813198d-b575-4bd2-98a5-42ac708061e3.jpeg?host=wbd-images.prod-vod.h264.io&partner=beamcom",
+    "imgMobile": "https://image.tmdb.org/t/p/original/zYHqyaJ5SJvAa0IZS5IS9RzJvXP.jpg",
+    "link": "#pelicula-mov-spider-man-un-nuevo-d-a",
+    "tag": "ESTRENO",
+    "meta": "2026 · 13+ · 2h 25m • Acción",
+    "buttonText": "VER PELÍCULA",
+    "showDays": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "showTimeStart": "00:00",
+    "showTimeEnd": "23:59",
+    "startDate": "",
+    "endDate": ""
+  },
+  {
     "type": "channel",
     "targetId": "RPP",
     "seriesId": "",
