@@ -101,6 +101,9 @@
     "poster": "https://image.tmdb.org/t/p/original/sMVixP18b8PS2jEagnbFbOvdkU3.jpg",
     "link": "go:next",
     "featured": false,
+    "homeSlides": [
+      "slide-proximamente-03o"
+    ],
     "posterHorizontal": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/59dc1d55-bb08-4bb4-85dd-d03e64f4fef1/21543c0c-770b-11f1-8052-0affff79b575.jpeg?host=wbd-images.prod-vod.h264.io&partner=beamcom",
     "posterVertical": "https://image.tmdb.org/t/p/original/d4KJiIEMJP5HgeIxiwgdT2sDA1Y.jpg",
     "logo": "https://image.tmdb.org/t/p/original/l6ZQhubKmgQrmW5F8pyO7iyBAnL.png",
@@ -258,13 +261,13 @@
             "titulo": "Venganza de Muerte",
             "descripcion": "El cuerpo inerte de Spear vuelve a la vida para llevar a cabo una venganza brutal.",
             "miniatura": "https://image.tmdb.org/t/p/original/gDbj7WMnpfWZn78O5O0SSqvuwBO.jpg",
-            "url": ""
+            "url": "https://app.drime.cloud/api/v1/file-entries/1502425502?shareable_link=cVFequLXXjpmX224tHkXoUg0bALYS3"
           },
           {
             "titulo": "Reino del Dolor",
             "descripcion": "Un Spear convertido en zombi deambula sin rumbo y sin propósito hasta que un sonido lejano despierta algo en lo más profundo de su ser y lo llama como un faro del pasado.",
             "miniatura": "https://image.tmdb.org/t/p/original/ut6vPgxvlmZbydtf3Dq0hycSoQ8.jpg",
-            "url": ""
+            "url": "https://app.drime.cloud/api/v1/file-entries/1502433640?shareable_link=TM2mvtDx0gLeC979PAfYz5XXqZTBKX"
           },
           {
             "titulo": "Festín de Carne",
