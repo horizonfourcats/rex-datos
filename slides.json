@@ -35,11 +35,11 @@
     "items": [
       {
         "type": "movie",
-        "id": "mov-spider-man-un-nuevo-d-a"
+        "id": "mov-hab-a-una-vez-en-hollywood"
       },
       {
         "type": "movie",
-        "id": "mov-family-guy-happy-hell-o-ween"
+        "id": "mov-spider-man-un-nuevo-d-a"
       },
       {
         "type": "movie",
@@ -56,10 +56,6 @@
       {
         "type": "movie",
         "id": "mov-chainsaw-man-la-pel-cula-arco-de-reze"
-      },
-      {
-        "type": "movie",
-        "id": "mov-hab-a-una-vez-en-hollywood"
       }
     ]
   },
