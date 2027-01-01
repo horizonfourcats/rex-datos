@@ -144,6 +144,10 @@
       {
         "type": "channel",
         "id": "Exitosa"
+      },
+      {
+        "type": "channel",
+        "id": "l1max"
       }
     ]
   },
