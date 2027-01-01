@@ -52,16 +52,14 @@
     "fechaEstreno": "",
     "sinopsis": "Tras morir inesperadamente y ser enviado al Infierno, las constantes quejas de Stewie y Brian hacen que el Diablo renuncie, cediéndoles el control del Infierno.",
     "poster": "https://image.tmdb.org/t/p/original/v4zLBCh6Gl8H4HI2rOBy0WN1qVz.jpg",
-    "posterHorizontal": "https://image.tmdb.org/t/p/original/i5XAKlLzmbGsBtr8T3vyGZHkanT.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/iMx8vNPaiekbxMmn9DT7ozKOmnR.jpg",
     "posterVertical": "https://image.tmdb.org/t/p/original/i5XAKlLzmbGsBtr8T3vyGZHkanT.jpg",
     "logo": "https://image.tmdb.org/t/p/original/7Ov4dYYTwhFirPJ1EQYSCuUJkXL.png",
     "trailer": "",
     "videoUrl": "https://app.drime.cloud/api/v1/file-entries/1501316865?shareable_link=vImbjpL5cRSG4rvYaPQmK9QN6CpxIO",
     "link": "go:familyguyhappy",
     "featured": false,
-    "homeSlides": [
-      "slide-peliculas-destacadas"
-    ]
+    "homeSlides": []
   },
   {
     "id": "mov-chainsaw-man-la-pel-cula-arco-de-reze",
