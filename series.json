@@ -596,25 +596,27 @@
   {
     "id": "ser-mikami-la-cazafantasmas",
     "title": "Mikami La cazafantasmas",
-    "genre": "Animación, Sci-Fi & Fantasy, Comedia",
+    "genre": "Animación, Comedia, Sci-Fi, Fantasía",
     "year": 1993,
     "seasonsCount": 1,
     "poster": "https://image.tmdb.org/t/p/original/s6bMNYqk6SV3QCCZNNFapuSgi4R.jpg",
     "link": "go:next",
     "featured": false,
+    "homeSlides": [],
     "posterHorizontal": "https://image.tmdb.org/t/p/original/gNBBFRCPXeAiEVpAhUbGPQBSaVa.jpg",
     "posterVertical": "https://image.tmdb.org/t/p/original/s6bMNYqk6SV3QCCZNNFapuSgi4R.jpg",
     "logo": "https://image.tmdb.org/t/p/original/cPlk3GEPdyhJuZQuJxVVFdAeAgS.png",
-    "clasificacion": "B-15",
+    "clasificacion": "14+",
     "generos": [
       "1 Temporada",
       "Animación",
-      "Sci-Fi & Fantasy",
-      "Comedia"
+      "Comedia",
+      "Sci-Fi",
+      "Fantasía"
     ],
     "sinopsis": "En un Japón donde el desarrollo urbano perturba a los espíritus, la cazafantasmas Reiko Mikami se dedica a exorcizar entidades sobrenaturales a cambio de grandes sumas de dinero. Acompañada por Yokoshima, un joven estudiante, y Okinu, una fantasma de más de 300 años, Mikami se enfrenta a toda clase de amenazas paranormales. Sin embargo, su obsesión por el dinero y las constantes ocurrencias de sus compañeros convierten cada trabajo en una disparatada aventura.",
     "trailer": "",
-    "fechaEstreno": "2027-01-01",
+    "fechaEstreno": "2027-01-03",
     "temporadas": [
       {
         "id": "1",
