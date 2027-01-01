@@ -9,14 +9,16 @@
     "fechaEstreno": "",
     "sinopsis": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
     "poster": "https://image.tmdb.org/t/p/original/zLMSIALbAuX0FjA94JvDFqpspD7.jpg",
-    "posterHorizontal": "https://image.tmdb.org/t/p/original/er1S5nJyDSkmy7i2KkPMBjbwK8x.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/nGJpQCAn2NKeDoEflLI5DIvsqoQ.jpg",
     "posterVertical": "https://image.tmdb.org/t/p/original/2WpXw0k9TYVGt7mcWLnRraUCpJr.jpg",
-    "logo": "https://image.tmdb.org/t/p/original/iGI91eIha7BV5qeHI3hIqY2bcIh.png",
+    "logo": "https://image.tmdb.org/t/p/original/gLOnj7Ex0cEW5FmUTPqgxOYhw8P.png",
     "trailer": "",
     "videoUrl": "https://stream.andromedans.live/8697b9c45c85a277a6e8009c298d81ee/226ac6bf100b9a571f2e38a43b5ea4d1:2027010201/master.m3u8",
     "link": "go:habaunavezenho",
     "featured": false,
-    "homeSlides": []
+    "homeSlides": [
+      "slide-peliculas-destacadas"
+    ]
   },
   {
     "id": "mov-spider-man-un-nuevo-d-a",
