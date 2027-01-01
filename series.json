@@ -2,24 +2,26 @@
   {
     "id": "ser-even-the-student-council-has-its-holes",
     "title": "Even the Student Council Has Its Holes",
-    "genre": "Animación, Comedia",
+    "genre": "Comedia, Anime, Animación, Ecchi",
     "year": 2026,
     "seasonsCount": 1,
     "poster": "https://image.tmdb.org/t/p/original/n7C1Y1GnZ23IKVblNwiYVrymA4N.jpg",
     "link": "go:next",
-    "featured": true,
+    "featured": false,
     "homeSlides": [],
-    "posterHorizontal": "https://image.tmdb.org/t/p/original/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
-    "posterVertical": "https://image.tmdb.org/t/p/original/n7C1Y1GnZ23IKVblNwiYVrymA4N.jpg",
-    "logo": "https://image.tmdb.org/t/p/original/bKvyj38ZrE7KWWh5iwQfc8jvm3k.png",
-    "clasificacion": "16",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/AuNDMinFYPeiI0kje2lggPGakiQ.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/wSSHazY4iBKJADOpXfwijuVGnTF.jpg",
+    "logo": "https://image.oceanveil.net/public/lp/student_council_holes_event/title_logo.png",
+    "clasificacion": "16+",
     "generos": [
       "1 Temporada",
+      "Comedia",
+      "Anime",
       "Animación",
-      "Comedia"
+      "Ecchi"
     ],
-    "sinopsis": "En la prestigiosa Academia Fujinasu, un instituto privado a las afueras de la ciudad, Ume Mizunoe, una joven entusiasta de la literatura, acepta formar parte del consejo estudiantil para no tener que repetir curso. Sin embargo, los miembros del consejo estudiantil resultan ser un grupo de individuos muy extraños.",
-    "trailer": "https://www.youtube.com/watch?v=VTRVLnzhl90",
+    "sinopsis": "Para no repetir año por ciencias, el brillante literato Ume entra al consejo escolar de Fujinasu, conviviendo con miembros muy peculiares en una tierna comedia.",
+    "trailer": "",
     "fechaEstreno": "",
     "temporadas": [
       {
@@ -27,81 +29,81 @@
         "nombre": "Temporada 1",
         "episodios": [
           {
-            "titulo": "Hasta los chicos de preparatoria tienen sus puntos débiles... / Ume asume la responsabilidad",
-            "descripcion": "Ume Mizunoe se une al consejo estudiantil para evitar repetir curso, pero allí se encuentra con personas de personalidades muy singulares. Comienza su labor con nerviosismo y se ve arrastrado por el fuerte carácter de los miembros del consejo.",
+            "titulo": "Episodio 1",
+            "descripcion": "Ume Mizunoe se une al consejo estudiantil para evitar repetir curso, pero allí se encuentra con personas de personalidades muy singulares.",
             "miniatura": "https://image.tmdb.org/t/p/original/8mwGjt5COkuTWPvu307HxNYRe1E.jpg",
             "url": "https://app.drime.cloud/api/v1/file-entries/1108049679?web=1&shareable_link=yTElZV8zJSE9B37ejrQZHm1mznLHMG",
             "subtitulos": [
               {
                 "label": "Español",
                 "lang": "es",
-                "src": "https://github.com/diegodevfox/subsss/raw/refs/heads/main/Click%20Me%20All%20Over%20-%20Episodio%201.ass",
+                "src": "https://github.com/diegodevfox/subsss/raw/refs/heads/main/Seitokai%20-%20Episodio%201.ass",
                 "default": true
               }
             ]
           },
           {
-            "titulo": "Messiah-tan / Los siete misterios y el turno de noche / ¡¡Aparece Komaro!!",
+            "titulo": "Episodio 2",
             "descripcion": "El consejo estudiantil recorre la escuela colocando nuevos carteles y posteriormente hacer patrulla nocturna.",
             "miniatura": "https://image.tmdb.org/t/p/original/eHvSM57hE07nFUnq7aeK2aYX41w.jpg",
             "url": "https://app.drime.cloud/api/v1/file-entries/1108049679?web=1&shareable_link=yTElZV8zJSE9B37ejrQZHm1mznLHMG"
           },
           {
-            "titulo": "Limpieza de la piscina y el episodio del traje de baño / Me alegro por ti",
+            "titulo": "Episodio 3",
             "descripcion": "Cuando Ume llega a casa, se encuentra con una figura sospechosa: ¡resulta ser nada menos que su hermana, Sho Mizunoe! Sho, Arisu y Komaro se enzarzan en una competencia para ver quién sabe más sobre Ume. ¿Qué está pasando aquí?",
             "miniatura": "https://image.tmdb.org/t/p/original/AuNDMinFYPeiI0kje2lggPGakiQ.jpg",
-            "url": ""
+            "url": "https://app.drime.cloud/api/v1/file-entries/1108239563?shareable_link=yTElZV8zJSE9B37ejrQZHm1mznLHMG"
           },
           {
-            "titulo": "Komaro y su buzón de sugerencias / El secreto de Terui-senpai / Koki-chan y el club de música ligera / ¡Cita en el almacén del gimnasio!",
+            "titulo": "Episodio 4",
             "descripcion": "El consejo estudiantil recibe una queja del club de la ceremonia del té británica porque el club de música cercano hace demasiado ruido. No son los instrumentos los que causan el ruido, ¡sino algo un poco más sensual!",
             "miniatura": "https://image.tmdb.org/t/p/original/bovL8nJ9p66gGkh9JlHKPKewtkF.jpg",
             "url": ""
           },
           {
-            "titulo": "¡El retiro de confraternidad del Consejo Estudiantil! / ¡Operación Ume Tan-Tan! / Ume comparte su paraguas",
+            "titulo": "Episodio 5",
             "descripcion": "Ume y Tan se escabullen para estudiar a Arisu, cuya verdadera naturaleza sigue siendo un misterio. Cuando ven una oportunidad y rebuscan entre sus cosas, ¡ella reaparece de repente! ¿Qué harán ahora?",
             "miniatura": "https://image.tmdb.org/t/p/original/y7z912TEqLT92V5tzVsg81SFTz4.jpg",
             "url": ""
           },
           {
-            "titulo": "Perdidos en el momento / Ume y Hiratsuka-sensei / Un día en la vida de Komaro",
+            "titulo": "Episodio 6",
             "descripcion": "Como agradecimiento por su ayuda, el consejo estudiantil se une al club de la ceremonia del té británica para una de sus actividades. Hisako termina en el baño e intenta volver a su asiento, ¡pero no puede abrir la puerta del cubículo!",
             "miniatura": "https://image.tmdb.org/t/p/original/g1FKcBY33Gf505v2zgljPNTU53Q.jpg",
             "url": ""
           },
           {
-            "titulo": "El desafío de Komaro",
-            "descripcion": "Aparece una nueva sugerencia en el recuadro. Inspirado en ello, Komaro propone vender bolas de arroz asequibles para estudiantes. El consejo estudiantil entra en acción para cumplir sus deseos y los de los estudiantes.",
+            "titulo": "Episodio 7",
+            "descripcion": "Aparece una nueva sugerencia en el recuadro. Inspirado en ello, Komaro propone vender bolas de arroz asequibles para estudiantes.",
             "miniatura": "https://image.tmdb.org/t/p/original/cHM7uUYuctrjwww5D5DL2NY0zJz.jpg",
             "url": ""
           },
           {
-            "titulo": "Un día en la vida de Satomi / Tarea de limpieza y pechos / ¡Que te mejores! / Las acusaciones de Ume sobre el «Playboy» / El plan de Tan / Solos con frío, juntos con calor",
+            "titulo": "Episodio 8",
             "descripcion": "En un frío día de invierno, Tan engaña a Ume con algo de dinero al fingir que le ofrece un calentador de manos. Sospechoso, Arisu decide que hay más en la historia, así que ella y Ume empiezan a seguir a Tan.",
             "miniatura": "https://image.tmdb.org/t/p/original/A0xJkHckzAGj0dZ1MKGz0kOgXC4.jpg",
             "url": ""
           },
           {
-            "titulo": "Komaro y el zoológico/Arisu in No-Bra-Land",
+            "titulo": "Episodio 9",
             "descripcion": "Arisu va a la escuela sin llevar sujetador debido a un error que cometió su madre. ¡Para desgracia de Arisu, Tan también se mete con ella! Como castigo, juegan a «¡golpea al xxx!».",
             "miniatura": "https://image.tmdb.org/t/p/original/wZJGzxE7UwdJNIWVd21fgDUbDrm.jpg",
             "url": ""
           },
           {
-            "titulo": "Komaro y una probada de ramen / El primer trabajo a tiempo parcial de Komaro / Los verdaderos sentimientos de Hisako",
-            "descripcion": "Komaro decide empezar un trabajo a tiempo parcial. Se dirige a la entrevista rebosante de motivación, tomando muy en serio los consejos de Ume y Arisu. Quizás con un poco de motivación de más... ¡¿y ahora todo se sume inesperadamente en el caos?!",
+            "titulo": "Episodio 10",
+            "descripcion": "Komaro decide empezar un trabajo a tiempo parcial. Se dirige a la entrevista rebosante de motivación, tomando muy en serio los consejos de Ume y Arisu.",
             "miniatura": "https://image.tmdb.org/t/p/original/5AYBUUds3wi7HWs3rJv6u8ofW0a.jpg",
             "url": ""
           },
           {
-            "titulo": "¡Excursión de verano a la playa del Consejo Estudiantil!",
+            "titulo": "Episodio 11",
             "descripcion": "¡Las tan esperadas vacaciones de verano! ¡El consejo estudiantil decide hacer una escapada a la playa con pernoctación! Pensaban ponerse los trajes de baño y dirigirse al mar, pero... ¡parece que a Hisako le pasa algo raro!",
             "miniatura": "https://image.tmdb.org/t/p/original/d1pbjWFqotVf1IvN2TPybOpM3u1.jpg",
             "url": ""
           },
           {
-            "titulo": "¡Bienvenido de nuevo!",
+            "titulo": "Episodio 12",
             "descripcion": "Todos disfrutan del mar y de una animada barbacoa. Antes de que nadie se dé cuenta, Hisako ha desaparecido. Ume la encuentra sola, lavando algo.",
             "miniatura": "https://image.tmdb.org/t/p/original/4AbHDOoFI3RPoo7yoXNnbecypQq.jpg",
             "url": ""
