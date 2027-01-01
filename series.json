@@ -327,6 +327,9 @@
     "poster": "https://image.tmdb.org/t/p/original/4GNrLW7b59bDviw0l92K5P49pgK.jpg",
     "link": "go:next",
     "featured": true,
+    "homeSlides": [
+      "slide-series-destacadas"
+    ],
     "posterHorizontal": "https://image.tmdb.org/t/p/original/yXL48NXi4oKnnUbxwHtjH7ZmoMk.jpg",
     "posterVertical": "https://image.tmdb.org/t/p/original/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
     "logo": "https://image.tmdb.org/t/p/original/w8LXR83apLBS8YodzovrgpbRkA8.png",
@@ -339,7 +342,7 @@
       "Anime"
     ],
     "sinopsis": "En un futuro sin sol, en el que los humanos se convierten en plantas para fabricar oxígeno, un joven desesperado se somete al cambio y termina desenterrando una conspiración.",
-    "trailer": "https://www.youtube.com/watch?v=2Qg_AfPF2sM",
+    "trailer": "",
     "fechaEstreno": "",
     "temporadas": [
       {
