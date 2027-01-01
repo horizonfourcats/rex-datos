@@ -1,5 +1,26 @@
 [
   {
+    "id": "mov-spider-man-un-nuevo-d-a",
+    "title": "Spider-Man: Un nuevo día",
+    "genre": "Ciencia ficción, Acción, Aventura",
+    "year": 2026,
+    "duracion": "2h 25m",
+    "clasificacion": "B",
+    "fechaEstreno": "",
+    "sinopsis": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado.",
+    "poster": "https://image.tmdb.org/t/p/original/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/fyaOQR7bgacK0BQNgEBDeIHdKhE.png",
+    "trailer": "https://www.youtube.com/watch?v=QXibcL7-XbU",
+    "videoUrl": "",
+    "link": "go:spidermanunnue",
+    "featured": false,
+    "homeSlides": [
+      "slide-peliculas-destacadas"
+    ]
+  },
+  {
     "id": "mov-family-guy-happy-hell-o-ween",
     "title": "Padre de familia Happy Hell-o-ween",
     "genre": "Animación, Comedia, Terror",
