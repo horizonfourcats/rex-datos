@@ -45,16 +45,20 @@
     "year": 2026,
     "duracion": "2h 31m",
     "clasificacion": "14+",
-    "fechaEstreno": "2027-03-21",
+    "fechaEstreno": "",
     "sinopsis": "Los queridos héroes de tres universos distintos se ven arrastrados hacia una colisión mortal donde enfrentarán una amenaza existencial como ninguna otra que hayan encontrado.",
-    "poster": "https://image.tmdb.org/t/p/original/3A4IzhQHCzX5nuQParZp07F5rCT.jpg",
-    "posterHorizontal": "https://image.tmdb.org/t/p/original/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
-    "posterVertical": "https://image.tmdb.org/t/p/original/3A4IzhQHCzX5nuQParZp07F5rCT.jpg",
-    "logo": "https://image.tmdb.org/t/p/original/lH6jJR9F2AayU8yBL8T3WlYjlQp.png",
+    "poster": "https://image.tmdb.org/t/p/original/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/kIuqq8jSfaILuxlJz46iNAIWfkj.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/zhYu1P6AloNRVYS6O89sEEpruy1.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/8VgW50sPYx7YIoowNxQpAOL99DU.png",
     "trailer": "",
-    "videoUrl": "",
+    "videoUrl": "http://108.175.13.7/movie/d927961f-e958-4704-95f5-ab82198986cd/5a625112c1cefdd1.mkv",
     "link": "go:avengersdoomsd",
-    "featured": false
+    "featured": false,
+    "homeSlides": [
+      "slide-peliculas-destacadas",
+      "slide-proximamente-03o"
+    ]
   },
   {
     "id": "mov-clayface",
