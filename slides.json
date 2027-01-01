@@ -103,7 +103,7 @@
     "id": "slide-cat-tv-peruana",
     "title": "TV Peruana",
     "subtitle": "",
-    "active": true,
+    "active": false,
     "items": [
       {
         "type": "channel",
