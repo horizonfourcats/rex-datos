@@ -27,8 +27,8 @@
         "Exitosa",
         "clarosports",
         "redbulltv",
-        "l1max",
-        "RPP"
+        "RPP",
+        "l1max"
       ]
     },
     {
@@ -254,7 +254,7 @@
       "posterHorizontal": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F54%2F28548886_e1ba32e3e325afb92adf0a448f23295e.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
       "posterVertical": "https://spotlight-pe.cdn.telefonica.com/customer/v1/source?image=http%3A%2F%2Fmedia.gvp.telefonica.com%2FstorageArea0%2FIMAGES%2F00%2F28%2F54%2F28548886_e1ba32e3e325afb92adf0a448f23295e.jpg&width=1920&height=1080&resize=CROP&format=WEBP",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/3/38/L1MAX-LOGO.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-      "streamUrl": "http://108.175.13.7/live/d927961f-e958-4704-95f5-ab82198986cd/c7f1fa9e8148c734/index.m3u8"
+      "streamUrl": "https://teveplay.net/api/stream/c7f1fa9e8148c734/index.m3u8"
     }
   }
 }
