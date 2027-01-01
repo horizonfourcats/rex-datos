@@ -3,7 +3,7 @@
     "id": "slide-tendencias",
     "title": "En Tendencia",
     "subtitle": "Lo más visto esta semana",
-    "active": true,
+    "active": false,
     "items": [
       {
         "type": "movie",
