@@ -176,6 +176,10 @@
       {
         "type": "channel",
         "id": "DW"
+      },
+      {
+        "type": "channel",
+        "id": "RT"
       }
     ]
   },
