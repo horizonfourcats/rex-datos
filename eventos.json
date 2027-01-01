@@ -1,17 +1,5 @@
 [
   {
-    "id": "evt-nuggets-vs-timberwolves",
-    "title": "Nuggets VS. Timberwolves",
-    "categoria": "NBA",
-    "sinopsis": "Mira a los Denver Nuggets contra los Minnesota Timberwolves en vivo desde Minneapolis.",
-    "img": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1b00cf05-09e6-4991-bfd8-0f6fb6851d7b/35/HERO-16X9/es-419/288x91._UR1920,1080_SX1920_FMavif_PQ65_.jpg",
-    "networkLogo": "https://1000logos.net/wp-content/uploads/2017/04/NBA-Logo.png",
-    "streamUrl": "https://bharat.indianservers.st/secure/iRwgkgyQvWasBjzzJebNufZSGudbjzWp/1798740000/1798768800/nba_minnesotatimberwolves_national_540p/index.m3u8",
-    "startTime": "2026-12-31T16:00:00-05:00",
-    "endTime": "2026-12-31T18:30:00-05:00",
-    "link": "go:next"
-  },
-  {
     "id": "evt-celtics-vs-lakers",
     "title": "Celtics VS. Lakers",
     "categoria": "NBA",
