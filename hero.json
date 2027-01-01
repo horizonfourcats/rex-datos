@@ -218,14 +218,16 @@
     "endDate": ""
   },
   {
-    "type": "live",
+    "type": "channel",
+    "targetId": "redbulltv",
+    "seriesId": "",
     "logo": "https://i.imgur.com/aPRRwuS.png",
     "title": "Red Bull TV",
     "subtitle": "Pasión por lo extremo",
     "desc": "Un canal de televisión internacional dedicado a los deportes extremos, la música y la cultura de aventura.",
     "img": "https://i.imgur.com/9U9EsTn.jpeg",
     "imgMobile": "https://i.imgur.com/9U9EsTn.jpeg",
-    "link": "go:rbtv",
+    "link": "#canal-redbulltv",
     "tag": "EN VIVO",
     "meta": "Deportes · Aventura",
     "buttonText": "VER EN VIVO",
@@ -239,6 +241,8 @@
       6
     ],
     "showTimeStart": "00:00",
-    "showTimeEnd": "23:59"
+    "showTimeEnd": "23:59",
+    "startDate": "",
+    "endDate": ""
   }
 ]
