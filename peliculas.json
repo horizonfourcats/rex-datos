@@ -1,5 +1,26 @@
 [
   {
+    "id": "mov-family-guy-happy-hell-o-ween",
+    "title": "Family Guy Happy Hell-o-ween",
+    "genre": "Animación, Comedia, Terror",
+    "year": 2026,
+    "duracion": "22m",
+    "clasificacion": "16+",
+    "fechaEstreno": "",
+    "sinopsis": "",
+    "poster": "https://image.tmdb.org/t/p/original/v4zLBCh6Gl8H4HI2rOBy0WN1qVz.jpg",
+    "posterHorizontal": "https://image.tmdb.org/t/p/original/i5XAKlLzmbGsBtr8T3vyGZHkanT.jpg",
+    "posterVertical": "https://image.tmdb.org/t/p/original/i5XAKlLzmbGsBtr8T3vyGZHkanT.jpg",
+    "logo": "https://image.tmdb.org/t/p/original/7Ov4dYYTwhFirPJ1EQYSCuUJkXL.png",
+    "trailer": "https://www.youtube.com/watch?v=dqCtpH7muKA",
+    "videoUrl": "https://app.drime.cloud/api/v1/file-entries/1501316865?shareable_link=vImbjpL5cRSG4rvYaPQmK9QN6CpxIO",
+    "link": "go:familyguyhappy",
+    "featured": false,
+    "homeSlides": [
+      "slide-peliculas-destacadas"
+    ]
+  },
+  {
     "id": "mov-chainsaw-man-la-pel-cula-arco-de-reze",
     "title": "Chainsaw Man – La película: Arco de Reze",
     "genre": "Animación, Acción, Romance, Fantasía",
