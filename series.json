@@ -46,13 +46,29 @@
             "titulo": "Episodio 2",
             "descripcion": "El consejo estudiantil recorre la escuela colocando nuevos carteles y posteriormente hacer patrulla nocturna.",
             "miniatura": "https://image.tmdb.org/t/p/original/eHvSM57hE07nFUnq7aeK2aYX41w.jpg",
-            "url": "https://app.drime.cloud/api/v1/file-entries/1108049679?web=1&shareable_link=yTElZV8zJSE9B37ejrQZHm1mznLHMG"
+            "url": "https://app.drime.cloud/api/v1/file-entries/1108049679?web=1&shareable_link=yTElZV8zJSE9B37ejrQZHm1mznLHMG",
+            "subtitulos": [
+              {
+                "label": "Español",
+                "lang": "es",
+                "src": "https://github.com/diegodevfox/subsss/blob/main/seitokai%20-%20episodio%202v.ass",
+                "default": true
+              }
+            ]
           },
           {
             "titulo": "Episodio 3",
             "descripcion": "Cuando Ume llega a casa, se encuentra con una figura sospechosa: ¡resulta ser nada menos que su hermana, Sho Mizunoe! Sho, Arisu y Komaro se enzarzan en una competencia para ver quién sabe más sobre Ume. ¿Qué está pasando aquí?",
             "miniatura": "https://image.tmdb.org/t/p/original/AuNDMinFYPeiI0kje2lggPGakiQ.jpg",
-            "url": "https://app.drime.cloud/api/v1/file-entries/1108239563?shareable_link=yTElZV8zJSE9B37ejrQZHm1mznLHMG"
+            "url": "https://app.drime.cloud/api/v1/file-entries/1108239563?shareable_link=yTElZV8zJSE9B37ejrQZHm1mznLHMG",
+            "subtitulos": [
+              {
+                "label": "Español",
+                "lang": "es",
+                "src": "https://github.com/diegodevfox/subsss/blob/main/seitokai%20-%20episodio%203.ass",
+                "default": true
+              }
+            ]
           },
           {
             "titulo": "Episodio 4",
