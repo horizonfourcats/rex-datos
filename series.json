@@ -88,7 +88,15 @@
             "titulo": "Episodio 9",
             "descripcion": "Arisu va a la escuela sin llevar sujetador debido a un error que cometió su madre. ¡Para desgracia de Arisu, Tan también se mete con ella! Como castigo, juegan a «¡golpea al xxx!».",
             "miniatura": "https://image.tmdb.org/t/p/original/wZJGzxE7UwdJNIWVd21fgDUbDrm.jpg",
-            "url": ""
+            "url": "https://app.drime.cloud/api/v1/file-entries/1338999291?shareable_link=yTElZV8zJSE9B37ejrQZHm1mznLHMG",
+            "subtitulos": [
+              {
+                "label": "Español",
+                "lang": "es",
+                "src": "https://github.com/diegodevfox/subsss/blob/main/Seitokai%20-%20episodio%209.ass",
+                "default": true
+              }
+            ]
           },
           {
             "titulo": "Episodio 10",
