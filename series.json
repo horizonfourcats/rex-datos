@@ -106,7 +106,15 @@
             "titulo": "Episodio 12",
             "descripcion": "Todos disfrutan del mar y de una animada barbacoa. Antes de que nadie se dé cuenta, Hisako ha desaparecido. Ume la encuentra sola, lavando algo.",
             "miniatura": "https://image.tmdb.org/t/p/original/4AbHDOoFI3RPoo7yoXNnbecypQq.jpg",
-            "url": ""
+            "url": "",
+            "subtitulos": [
+              {
+                "label": "Español",
+                "lang": "es",
+                "src": "https://github.com/diegodevfox/subsss/blob/main/SEITO%20-%20episodio%2012.ass",
+                "default": true
+              }
+            ]
           }
         ]
       }
